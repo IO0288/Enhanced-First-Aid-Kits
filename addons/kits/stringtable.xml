@@ -3,72 +3,95 @@
     <Package name="kits">
         <Key ID="STR_efak_kits_IFAK_Display">
             <English>Individual First Aid Kit (IFAK)</English>
+            <Chinesesimp>个人急救包（IFAK）</Chinesesimp>
         </Key>
         <Key ID="STR_efak_kits_IFAK_DESC">
             <English>Individual First Aid Kit, carried by every soldier. Open it to see and change what is inside.</English>
+            <Chinesesimp>每名士兵携带的个人急救包。打开后可查看和调整包内物品。</Chinesesimp>
         </Key>
         <Key ID="STR_efak_kits_AFAK_Display">
             <English>Advanced First Aid Kit (AFAK)</English>
+            <Chinesesimp>高级急救包（AFAK）</Chinesesimp>
         </Key>
         <Key ID="STR_efak_kits_AFAK_DESC">
             <English>Advanced First Aid Kit, with enough for more than one casualty. Open it to see and change what is inside.</English>
+            <Chinesesimp>高级急救包，物资足以救治多名伤员。打开后可查看和调整包内物品。</Chinesesimp>
         </Key>
         <Key ID="STR_efak_kits_MFAK_Display">
             <English>Multiple First Aid Kit (MFAK)</English>
+            <Chinesesimp>多人急救包（MFAK）</Chinesesimp>
         </Key>
         <Key ID="STR_efak_kits_MFAK_DESC">
             <English>Multiple First Aid Kit, supplies for several casualties. Fits into a backpack. Open it to see and change what is inside.</English>
+            <Chinesesimp>多人急救包，提供救治多名伤员的物资，可放入背包。打开后可查看和调整包内物品。</Chinesesimp>
         </Key>
         <Key ID="STR_efak_kits_MFAKPlus_Display">
             <English>Multiple First Aid Kit Plus (MFAK+)</English>
+            <Chinesesimp>加强型多人急救包（MFAK+）</Chinesesimp>
         </Key>
         <Key ID="STR_efak_kits_MFAKPlus_DESC">
             <English>Multiple First Aid Kit with more room, supplies for a whole squad. Fits into a backpack. Open it to see and change what is inside.</English>
+            <Chinesesimp>容量更大的多人急救包，提供全班所需物资，可放入背包。打开后可查看和调整包内物品。</Chinesesimp>
         </Key>
         <Key ID="STR_efak_kits_NarcBox_Display">
             <English>Narc Box</English>
+            <Chinesesimp>药品箱</Chinesesimp>
         </Key>
         <Key ID="STR_efak_kits_NarcBox_DESC">
             <English>Small hard case for the drugs: painkillers, injectors, vials and syringes, nothing else. Open it to see and change what is inside.</English>
+            <Chinesesimp>仅存放止痛药、注射剂、药瓶和注射器的小型硬壳药品箱。打开后可查看和调整箱内物品。</Chinesesimp>
         </Key>
         <Key ID="STR_efak_kits_Action_Root">
             <English>First Aid Kits</English>
+            <Chinesesimp>急救包</Chinesesimp>
         </Key>
         <Key ID="STR_efak_kits_Action_RootOther">
             <English>First Aid Kits</English>
+            <Chinesesimp>急救包</Chinesesimp>
         </Key>
         <Key ID="STR_efak_kits_3DEN_CrateContents_IFAK">
             <English>IFAK contents</English>
+            <Chinesesimp>IFAK 包内物品</Chinesesimp>
         </Key>
         <Key ID="STR_efak_kits_3DEN_CrateContents_AFAK">
             <English>AFAK contents</English>
+            <Chinesesimp>AFAK 包内物品</Chinesesimp>
         </Key>
         <Key ID="STR_efak_kits_3DEN_CrateContents_MFAK">
             <English>MFAK contents</English>
+            <Chinesesimp>MFAK 包内物品</Chinesesimp>
         </Key>
         <Key ID="STR_efak_kits_3DEN_CrateContents_MFAKPlus">
             <English>MFAK+ contents</English>
+            <Chinesesimp>MFAK+ 包内物品</Chinesesimp>
         </Key>
         <Key ID="STR_efak_kits_3DEN_CrateContents_NarcBox">
             <English>Narc box contents</English>
+            <Chinesesimp>药品箱内物品</Chinesesimp>
         </Key>
         <Key ID="STR_efak_kits_3DEN_CrateName_IFAK">
             <English>IFAK name</English>
+            <Chinesesimp>IFAK 名称</Chinesesimp>
         </Key>
         <Key ID="STR_efak_kits_3DEN_CrateName_AFAK">
             <English>AFAK name</English>
+            <Chinesesimp>AFAK 名称</Chinesesimp>
         </Key>
         <Key ID="STR_efak_kits_3DEN_CrateName_MFAK">
             <English>MFAK name</English>
+            <Chinesesimp>MFAK 名称</Chinesesimp>
         </Key>
         <Key ID="STR_efak_kits_3DEN_CrateName_MFAKPlus">
             <English>MFAK+ name</English>
+            <Chinesesimp>MFAK+ 名称</Chinesesimp>
         </Key>
         <Key ID="STR_efak_kits_3DEN_CrateName_NarcBox">
             <English>Narc box name</English>
+            <Chinesesimp>药品箱名称</Chinesesimp>
         </Key>
         <Key ID="STR_efak_kits_FrameworkMismatch">
             <English>Enhanced First Aid Kits %1 runs on another version of its kit framework, which another mod brings along (Enhanced Utility Pouches). Update both to their latest version.</English>
+            <Chinesesimp>Enhanced First Aid Kits %1 使用的包框架版本与另一模组（Enhanced Utility Pouches）提供的版本不同。请将两个模组都更新至最新版本。</Chinesesimp>
         </Key>
     </Package>
 </Project>

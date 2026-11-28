@@ -3,192 +3,255 @@
     <Package name="gui">
         <Key ID="STR_efak_gui_Load">
             <English>Carrying</English>
+            <Chinesesimp>携带负载</Chinesesimp>
         </Key>
         <Key ID="STR_efak_gui_Close">
             <English>Close</English>
+            <Chinesesimp>关闭</Chinesesimp>
         </Key>
         <Key ID="STR_efak_gui_Contents_Take">
             <English>Take</English>
+            <Chinesesimp>取出</Chinesesimp>
         </Key>
         <Key ID="STR_efak_gui_Contents_Take_Tooltip">
             <English>Takes the whole stack of the selected item out of the kit. A double click on a row does the same.</English>
+            <Chinesesimp>从包中取出所选物品的整组数量。双击该行也可执行相同操作。</Chinesesimp>
         </Key>
         <Key ID="STR_efak_gui_Rename_Tooltip">
             <English>Give this kit a name of your own.\nReturn keeps it, Escape cancels, an\nempty name gives back the usual one.</English>
+            <Chinesesimp>为此包设置自定义名称。\n按回车保存，Esc 取消，\n留空则恢复默认名称。</Chinesesimp>
         </Key>
         <Key ID="STR_efak_gui_RenameReset_Tooltip">
             <English>Back to the usual name</English>
+            <Chinesesimp>恢复默认名称</Chinesesimp>
         </Key>
         <Key ID="STR_efak_gui_KitSwitch_Tooltip">
             <English>Every kit you can reach from here:\nyour own, the casualty's and those\nin the crate. Pick one to switch to it.</English>
+            <Chinesesimp>此处可访问的所有包：\n自己的、伤员的以及箱内的包。\n选择一个即可切换。</Chinesesimp>
         </Key>
         <Key ID="STR_efak_gui_KitGone">
             <English>That kit is gone - showing the next one</English>
+            <Chinesesimp>此包已不在原处，已切换到下一个包</Chinesesimp>
         </Key>
         <Key ID="STR_efak_gui_Partial_Kit">
             <English>Only %1x %2 still fits in the kit</English>
+            <Chinesesimp>包内只能再放入 %1 个 %2</Chinesesimp>
         </Key>
         <Key ID="STR_efak_gui_Partial_Defaults">
             <English>Only %1x %2 - then the kit holds as many as its default contents</English>
+            <Chinesesimp>只能放入 %1 个 %2，随后即达到默认配置数量</Chinesesimp>
         </Key>
         <Key ID="STR_efak_gui_Partial_Inventory">
             <English>Only %1x %2 still fits on you - move the rest again to put it on the ground</English>
+            <Chinesesimp>身上只能再放入 %1 个 %2，再次移动剩余物品可将其放到地面</Chinesesimp>
         </Key>
         <Key ID="STR_efak_gui_Partial_Simple">
             <English>Only %1x %2 still fits on you</English>
+            <Chinesesimp>身上只能再放入 %1 个 %2</Chinesesimp>
         </Key>
         <Key ID="STR_efak_gui_Partial_Crate">
             <English>Only %1x %2 still fits in the crate</English>
+            <Chinesesimp>箱内只能再放入 %1 个 %2</Chinesesimp>
         </Key>
         <Key ID="STR_efak_gui_Partial_CrateKit">
             <English>Only %1x %2 still fits in the crate - move the rest again to put it on the ground</English>
+            <Chinesesimp>箱内只能再放入 %1 个 %2，再次移动剩余物品可将其放到地面</Chinesesimp>
         </Key>
         <Key ID="STR_efak_gui_Moved_Ground">
             <English>%1x %2 put on the ground</English>
+            <Chinesesimp>已将 %1 个 %2 放到地面</Chinesesimp>
         </Key>
         <Key ID="STR_efak_gui_NoRoom">
             <English>No room for %1</English>
+            <Chinesesimp>没有空间存放 %1</Chinesesimp>
         </Key>
         <Key ID="STR_efak_gui_Error_PackingOff">
             <English>Packing into this kit is switched off</English>
+            <Chinesesimp>已禁用向此包装入物品</Chinesesimp>
         </Key>
         <Key ID="STR_efak_gui_DroppedUnexpected">
             <English>%1 item(s) did not fit after all and are on the ground</English>
+            <Chinesesimp>有 %1 件物品因空间不足被放到地面</Chinesesimp>
         </Key>
         <Key ID="STR_efak_gui_Header_Inventory">
             <English>Your inventory</English>
+            <Chinesesimp>你的物品栏</Chinesesimp>
         </Key>
         <Key ID="STR_efak_gui_Header_Kit">
             <English>Kit contents</English>
+            <Chinesesimp>包内物品</Chinesesimp>
         </Key>
         <Key ID="STR_efak_gui_Capacity">
             <English>Capacity</English>
+            <Chinesesimp>容量</Chinesesimp>
         </Key>
         <Key ID="STR_efak_gui_MassUnit">
             <English>mass</English>
+            <Chinesesimp>质量单位</Chinesesimp>
         </Key>
         <Key ID="STR_efak_gui_UnpackAll_Done">
             <English>%1 items taken out of the kit</English>
+            <Chinesesimp>已从包中取出 %1 件物品</Chinesesimp>
         </Key>
         <Key ID="STR_efak_gui_UnpackAll_Ground">
             <English>%1 items taken out of the kit, %2 of them are on the ground - no room left</English>
+            <Chinesesimp>已从包中取出 %1 件物品，其中 %2 件因空间不足被放到地面</Chinesesimp>
         </Key>
         <Key ID="STR_efak_gui_UnpackAll_None">
             <English>Nothing to take out</English>
+            <Chinesesimp>没有可取出的物品</Chinesesimp>
         </Key>
         <Key ID="STR_efak_gui_Hint_Controls_Tooltip">
             <English>Double click or drag an item to move one.\nHold Ctrl to move the whole stack, or\nShift to move half of it.\n\nWhile dragging, scroll up or down to\nincrease or decrease the count shown next\nto the mouse, or middle click to take the\nwhole stack.\n\nDrop onto Ground, Uniform, Vest or\nBackpack to put it exactly there.\nEvery move happens at once.</English>
+            <Chinesesimp>双击或拖动物品可移动一件。\n按住 Ctrl 移动整组，\n按住 Shift 移动一半。\n\n拖动时，上下滚动滚轮可增减\n鼠标旁显示的数量，\n按鼠标中键可选择整组。\n\n拖放到地面、制服、背心或背包，\n可将物品放到指定位置。\n所有移动立即生效。</Chinesesimp>
         </Key>
         <Key ID="STR_efak_gui_Error_NotOpenedYet">
             <English>Nobody has carried this kit yet - pick it up first</English>
+            <Chinesesimp>尚无人携带过此包，请先拾取</Chinesesimp>
         </Key>
         <Key ID="STR_efak_gui_Hint_Controls">
             <English>&lt;t color='#F5A524'&gt;Double click&lt;/t&gt; or &lt;t color='#F5A524'&gt;drag&lt;/t&gt; moves one item&#160;&#160;&lt;t color='#69717E'&gt;·&lt;/t&gt;&#160;&#160;&lt;t color='#F5A524'&gt;One click&lt;/t&gt; + &lt;t color='#F5A524'&gt;Ctrl&lt;/t&gt; for the whole stack, + &lt;t color='#F5A524'&gt;Shift&lt;/t&gt; for half&lt;br/&gt;While dragging, &lt;t color='#F5A524'&gt;scroll up / down&lt;/t&gt; to increase / decrease the count, &lt;t color='#F5A524'&gt;middle click&lt;/t&gt; for the whole stack</English>
+            <Chinesesimp>&lt;t color='#F5A524'&gt;双击&lt;/t&gt;或&lt;t color='#F5A524'&gt;拖动&lt;/t&gt;移动一件物品  &lt;t color='#69717E'&gt;·&lt;/t&gt;  &lt;t color='#F5A524'&gt;单击&lt;/t&gt; + &lt;t color='#F5A524'&gt;Ctrl&lt;/t&gt; 移动整组，+ &lt;t color='#F5A524'&gt;Shift&lt;/t&gt; 移动一半&lt;br/&gt;拖动时，&lt;t color='#F5A524'&gt;上下滚动&lt;/t&gt;增减数量，&lt;t color='#F5A524'&gt;鼠标中键&lt;/t&gt;选择整组</Chinesesimp>
         </Key>
         <Key ID="STR_efak_gui_TakeInto">
             <English>Unload container</English>
+            <Chinesesimp>取出后存放位置</Chinesesimp>
         </Key>
         <Key ID="STR_efak_gui_TakeInto_Tooltip">
             <English>Where items you take out of this kit go first.\nWhatever does not fit there goes into your other\nclothing - it only ends up on the ground when none\nof it has room.\n\nAutomatic: uniform, then vest, then backpack.\n\nThe row at the bottom shows where everything is.</English>
+            <Chinesesimp>从此包取出的物品优先放入的位置。\n该处放不下的物品会转入其他随身容器，\n只有所有容器均无空间时才会放到地面。\n\n自动：依次尝试制服、背心、背包。\n\n底部一行显示物品的存放位置。</Chinesesimp>
         </Key>
         <Key ID="STR_efak_gui_TakeInto_Forced">
             <English>Set by the mission for this kit.\nWhatever does not fit there goes into your other\nclothing - it only ends up on the ground when none\nof it has room.</English>
+            <Chinesesimp>此包的存放位置由任务指定。\n该处放不下的物品会转入其他随身容器，\n只有所有容器均无空间时才会放到地面。</Chinesesimp>
         </Key>
         <Key ID="STR_efak_gui_Preview_Ground">
             <English>Ground</English>
+            <Chinesesimp>地面</Chinesesimp>
         </Key>
         <Key ID="STR_efak_gui_Preview_None">
             <English>none</English>
+            <Chinesesimp>无</Chinesesimp>
         </Key>
         <Key ID="STR_efak_gui_Preview_Movable">
             <English>From the kit or the ground: drag it onto another container, the ground or back into the kit.</English>
+            <Chinesesimp>来自包内或地面的物品：可拖到其他容器、地面，或放回包内。</Chinesesimp>
         </Key>
         <Key ID="STR_efak_gui_Preview_OnlyKitItems">
             <English>Only what comes out of the kit or off the ground can be placed and moved here.</English>
+            <Chinesesimp>此处只能放置和移动从包内或地面取来的物品。</Chinesesimp>
         </Key>
         <Key ID="STR_efak_gui_Preview_NoRoomIn">
             <English>%1: no room left</English>
+            <Chinesesimp>%1：空间已满</Chinesesimp>
         </Key>
         <Key ID="STR_efak_gui_Header_Crate">
             <English>Crate</English>
+            <Chinesesimp>箱子</Chinesesimp>
         </Key>
         <Key ID="STR_efak_gui_Header_Vehicle">
             <English>Vehicle</English>
+            <Chinesesimp>载具</Chinesesimp>
         </Key>
         <Key ID="STR_efak_gui_PackAll_Done">
             <English>%1 items packed into the kit</English>
+            <Chinesesimp>已向包内装入 %1 件物品</Chinesesimp>
         </Key>
         <Key ID="STR_efak_gui_PackAll_Partial">
             <English>%1 items packed into the kit, the rest does not fit or is not allowed</English>
+            <Chinesesimp>已向包内装入 %1 件物品，其余物品因空间不足或不被允许而未装入</Chinesesimp>
         </Key>
         <Key ID="STR_efak_gui_PackAll_None">
             <English>Nothing here fits in the kit</English>
+            <Chinesesimp>此处没有可装入包内的物品</Chinesesimp>
         </Key>
         <Key ID="STR_efak_gui_PackAll_DefaultsFull">
             <English>The kit already holds its full default contents</English>
+            <Chinesesimp>包内已备齐默认配置物品</Chinesesimp>
         </Key>
         <Key ID="STR_efak_gui_PackAll_DefaultsDone">
             <English>%1 items packed - the kit holds its full default contents again</English>
+            <Chinesesimp>已装入 %1 件物品，包内已重新备齐默认配置物品</Chinesesimp>
         </Key>
         <Key ID="STR_efak_gui_PackAll_DefaultsMissing">
             <English>%1 items packed - %2 items of the default contents are still missing</English>
+            <Chinesesimp>已装入 %1 件物品，默认配置仍缺少 %2 件物品</Chinesesimp>
         </Key>
         <Key ID="STR_efak_gui_PackAll_DefaultsNone">
             <English>Nothing here fits - %1 items of the default contents are missing</English>
+            <Chinesesimp>此处没有可装入的物品，默认配置缺少 %1 件物品</Chinesesimp>
         </Key>
         <Key ID="STR_efak_gui_ToKit_Tooltip">
             <English>Move the selected stack into the kit</English>
+            <Chinesesimp>将所选的一组物品装入包内</Chinesesimp>
         </Key>
         <Key ID="STR_efak_gui_ToInventory_Tooltip">
             <English>Take the selected stack out of the kit</English>
+            <Chinesesimp>从包内取出所选的一组物品</Chinesesimp>
         </Key>
         <Key ID="STR_efak_gui_PackAll_Tooltip">
             <English>Move everything on the left into the kit, as far as it fits</English>
+            <Chinesesimp>将左侧所有物品装入包内，直到空间不足</Chinesesimp>
         </Key>
         <Key ID="STR_efak_gui_PackAll_Tooltip_Defaults">
             <English>Fill the kit up to its default contents from the left, as far as it fits</English>
+            <Chinesesimp>使用左侧物品将此包补充至默认配置，直到空间不足</Chinesesimp>
         </Key>
         <Key ID="STR_efak_gui_UnpackAll_Tooltip">
             <English>Empty the kit into the left list</English>
+            <Chinesesimp>将包内所有物品取出到左侧列表</Chinesesimp>
         </Key>
         <Key ID="STR_efak_gui_Search_Placeholder">
             <English>Search</English>
+            <Chinesesimp>搜索</Chinesesimp>
         </Key>
         <Key ID="STR_efak_gui_Items_Count">
             <English>%1 items</English>
+            <Chinesesimp>%1 件物品</Chinesesimp>
         </Key>
         <Key ID="STR_efak_gui_Search_Tooltip">
             <English>Search by name or classname. Right click to clear. Pack all and Take all only move what the search shows.</English>
+            <Chinesesimp>按名称或类名搜索。右键清空。全部装入和全部取出仅移动搜索结果中的物品。</Chinesesimp>
         </Key>
         <Key ID="STR_efak_gui_Sort_Tooltip">
             <English>Sort all lists by</English>
+            <Chinesesimp>所有列表的排序依据</Chinesesimp>
         </Key>
         <Key ID="STR_efak_gui_SortDirection_Tooltip">
             <English>Sort direction</English>
+            <Chinesesimp>排序方向</Chinesesimp>
         </Key>
         <Key ID="STR_efak_gui_Sort_Name">
             <English>Name</English>
+            <Chinesesimp>名称</Chinesesimp>
         </Key>
         <Key ID="STR_efak_gui_Sort_Mass">
             <English>Stack mass</English>
+            <Chinesesimp>整组重量</Chinesesimp>
         </Key>
         <Key ID="STR_efak_gui_Sort_Amount">
             <English>Amount</English>
+            <Chinesesimp>数量</Chinesesimp>
         </Key>
         <Key ID="STR_efak_gui_Amount_Tooltip">
             <English>How many Pack and Take move. Empty moves the whole stack.</English>
+            <Chinesesimp>装入和取出的数量。留空则移动整组。</Chinesesimp>
         </Key>
         <Key ID="STR_efak_gui_ShowAll">
             <English>Show all</English>
+            <Chinesesimp>显示全部</Chinesesimp>
         </Key>
         <Key ID="STR_efak_gui_ShowAll_Tooltip">
             <English>Also list what cannot go into this kit, greyed out.</English>
+            <Chinesesimp>同时以灰色列出不允许装入此包的物品。</Chinesesimp>
         </Key>
         <Key ID="STR_efak_gui_Row_NotAllowed">
             <English>Cannot go into this kit</English>
+            <Chinesesimp>不能装入此包</Chinesesimp>
         </Key>
         <Key ID="STR_efak_gui_Row_Gone">
             <English>None left here - all of it moved since the window was opened</English>
+            <Chinesesimp>此处已无剩余，所有物品均已在打开窗口后移走</Chinesesimp>
         </Key>
     </Package>
 </Project>
