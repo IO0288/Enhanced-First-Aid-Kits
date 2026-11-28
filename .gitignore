@@ -1,6 +1,8 @@
 # ArmA 3
 *.pbo
 *.bisign
+*.hemttprivatekey
+*.biprivatekey
 
 ## Added by HEMTT
 releases/*

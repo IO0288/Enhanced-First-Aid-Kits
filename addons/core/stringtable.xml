@@ -1,209 +1,61 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Project name="efak">
     <Package name="core">
-        <Key ID="STR_efak_core_SubCategory_Top">
-            <English>0) Quick setup &amp; debug</English>
-            <Chinesesimp>0) 快速设置与调试</Chinesesimp>
+        <Key ID="STR_efak_core_3DEN_Category">
+            <English>Enhanced First Aid Kits</English>
+            <Chinesesimp>增强急救包</Chinesesimp>
         </Key>
-        <Key ID="STR_efak_core_SubCategory_General">
-            <English>1) General</English>
-            <Chinesesimp>1) 常规</Chinesesimp>
+        <Key ID="STR_efak_core_3DEN_CrateContents_Tooltip">
+            <English>What every kit of this type in this container\nstarts with: classname, then amount, one\nafter another or one per line:\nACE_fieldDressing 6\nACE_tourniquet 2\n\nThe array form of the CBA settings works\ntoo. Empty: the kits get the default contents.</English>
+            <Chinesesimp>此容器中该类型所有包的初始物品：\n类名后接数量，可连续填写或每行一项：\nACE_fieldDressing 6\nACE_tourniquet 2\n\n也支持 CBA 设置中的数组格式。\n留空则使用默认物品。</Chinesesimp>
         </Key>
-        <Key ID="STR_efak_core_Setting_EnablePacking">
-            <English>Allow packing in the kit window</English>
-            <Chinesesimp>允许在包窗口中装入物品</Chinesesimp>
+        <Key ID="STR_efak_core_3DEN_CrateName_Tooltip">
+            <English>A name for every kit of this type in this\ncontainer - shown wherever the kit is,\nlike a name a player gives it.\nEmpty: the usual name.</English>
+            <Chinesesimp>为此容器中该类型的所有包命名。\n与玩家设置的自定义名称一样，\n会在所有显示此包的位置生效。\n留空则使用默认名称。</Chinesesimp>
         </Key>
-        <Key ID="STR_efak_core_Setting_EnablePacking_Desc">
-            <English>Lets players put items into this kit by\nhand, in the window that opens a kit.\n\nTaking items out always works.</English>
-            <Chinesesimp>允许玩家在包窗口中手动装入物品。\n\n取出物品始终可用。</Chinesesimp>
+        <Key ID="STR_efak_core_3DEN_KitContents">
+            <English>Kit contents</English>
+            <Chinesesimp>包内物品</Chinesesimp>
         </Key>
-        <Key ID="STR_efak_core_DroppedOnGround">
-            <English>No room for %1x %2 - dropped on the ground</English>
-            <Chinesesimp>没有空间存放 %1 个 %2，已放到地面</Chinesesimp>
+        <Key ID="STR_efak_core_3DEN_KitContents_Tooltip">
+            <English>What this unit's first aid kits hold when the mission starts.\nSet by the kits tab of the ACE Arsenal - edit the loadout there rather than here.\nEmpty: every kit starts with the default contents.</English>
+            <Chinesesimp>任务开始时，此单位急救包内的物品。\n由 ACE 军械库的包选项卡设置，请在那里编辑配装，不要在此处修改。\n留空：所有包使用默认物品初始化。</Chinesesimp>
         </Key>
-        <Key ID="STR_efak_core_Setting_Preset">
-            <English>Fast edit | Choose realism mode</English>
-            <Chinesesimp>快速设置 | 选择拟真模式</Chinesesimp>
+        <Key ID="STR_efak_core_Action_Drop">
+            <English>Drop on the ground</English>
+            <Chinesesimp>放到地面</Chinesesimp>
         </Key>
-        <Key ID="STR_efak_core_Setting_Preset_Desc">
-            <English>Changes the rules of all kits at once.\n\nPick a mode and press OK. Packing, arsenal\nediting, forced contents, kit weight,\nwhich kits treatments may use and how far\nfrom the medic a kit may lie are all set\nto match it. Then this box jumps back to\n&quot;Choose to apply...&quot; - it only applies a\nmode, it does not stay on. Every setting\ncan still be changed by hand afterwards.\n\nNever changed: capacities, default\ncontents, whitelists, blacklists and\nnames. Pouches of other mods keep their\nown item rules.\n\n\nPLAYERS CAN DO EVERYTHING\nAny item fits, kits go into kits, the\narsenal can add and remove, what is in a\nkit weighs nothing. Kits are used lying\nup to 3 m away, MFAK and MFAK+ up to 5 m.\n\nNORMAL\nThe mod's own defaults: MFAK and MFAK+\nare used lying up to 3 m away.\n\nHARDCORE\nThe arsenal can only take items out.\nKits are refilled only up to their\ndefault contents. What is in a kit\nweighs fully. MFAK and MFAK+ are unloaded\ninto the backpack, and a treatment cannot\nuse them until they are unpacked - not\nfrom the ground either.\n\nHARDCORE+\nHardcore, and also: every loadout brings\ncomplete kits, the arsenal cannot change\nkits at all, an empty kit is thrown away.\n\nFORCE EVERYTHING\nFixed kits, for groups that hand out\nloadouts: every loadout brings complete\nkits, the arsenal cannot change them, and\nnothing can be packed by hand.</English>
-            <Chinesesimp>一次性修改所有包的规则。\n\n选择模式后按确定，即可相应设置物品装入、\n军械库编辑、强制默认物品、内容物重量、\n治疗可使用的包以及地面包的可用距离。\n应用后此选项会回到“选择并应用……”，\n它只负责应用模式，不会保持选中状态。\n之后仍可手动修改每项设置。\n\n不会修改：容量、默认物品、白名单、\n黑名单和名称。其他模组的收纳包\n保留各自的物品规则。\n\n\n完全自由\n允许装入任何物品，允许包内嵌套，\n军械库可添加和移除物品，内容物不计重量。\n可使用 3 米内的地面包，\nMFAK 和 MFAK+ 的距离为 5 米。\n\n普通\n使用模组默认规则：\n可使用 3 米内的地面 MFAK 和 MFAK+。\n\n硬核\n军械库只能取出物品。\n只能补充至默认物品数量。\n内容物按实际重量计算。\nMFAK 和 MFAK+ 的物品优先取出到背包，\n必须先取出物品才能用于治疗，\n也不能直接使用地面包内物品。\n\n硬核+\n在硬核基础上：每次加载配装都获得完整的包，\n军械库完全不能修改包，空包会被移除。\n\n强制全部规则\n适用于统一发放配装的团队：\n每次加载配装都获得完整的包，\n军械库不能修改包，也不能手动装入物品。</Chinesesimp>
+        <Key ID="STR_efak_core_Action_OpenKit">
+            <English>Open</English>
+            <Chinesesimp>打开</Chinesesimp>
         </Key>
-        <Key ID="STR_efak_core_Preset_None">
-            <English>Choose to apply...</English>
-            <Chinesesimp>选择并应用……</Chinesesimp>
+        <Key ID="STR_efak_core_Action_ShowContents">
+            <English>Quick access</English>
+            <Chinesesimp>快速取用</Chinesesimp>
         </Key>
-        <Key ID="STR_efak_core_Preset_Sandbox">
-            <English>Players can do everything</English>
-            <Chinesesimp>完全自由</Chinesesimp>
+        <Key ID="STR_efak_core_Action_UnpackAll">
+            <English>Unpack everything</English>
+            <Chinesesimp>全部取出</Chinesesimp>
         </Key>
-        <Key ID="STR_efak_core_Preset_Normal">
-            <English>Normal</English>
-            <Chinesesimp>普通</Chinesesimp>
+        <Key ID="STR_efak_core_Action_Wear">
+            <English>Put on: %1</English>
+            <Chinesesimp>穿戴：%1</Chinesesimp>
         </Key>
-        <Key ID="STR_efak_core_Preset_Hardcore">
-            <English>Hardcore</English>
-            <Chinesesimp>硬核</Chinesesimp>
-        </Key>
-        <Key ID="STR_efak_core_Preset_HardcorePlus">
-            <English>Hardcore+</English>
-            <Chinesesimp>硬核+</Chinesesimp>
-        </Key>
-        <Key ID="STR_efak_core_Preset_Fixed">
-            <English>Force everything (fixed kits)</English>
-            <Chinesesimp>强制全部规则（固定配置）</Chinesesimp>
-        </Key>
-        <Key ID="STR_efak_core_Setting_AllowNesting">
-            <English>Allow kits inside kits</English>
-            <Chinesesimp>允许在包内存放其他包</Chinesesimp>
-        </Key>
-        <Key ID="STR_efak_core_Setting_AllowNesting_Desc">
-            <English>Lets a kit go inside another kit.\n\nOff by default: nesting folds any amount\nof gear into a single item.</English>
-            <Chinesesimp>允许将一个包装入另一个包。\n\n默认关闭：嵌套可将任意数量的装备\n收纳到单件物品中。</Chinesesimp>
-        </Key>
-        <Key ID="STR_efak_core_Setting_ItemFilter">
-            <English>Allowed items</English>
-            <Chinesesimp>允许存放的物品</Chinesesimp>
-        </Key>
-        <Key ID="STR_efak_core_Setting_ItemFilter_Desc">
-            <English>Which items may go into this kit.\n\nMedical items only: everything ACE\ntreatments use, plus the whitelist.\nWhitelist only: the whitelist, nothing else.\nAnything: every item and magazine.\n\nWorn gear never goes in - uniforms,\nvests, helmets, glasses, night vision.\n\nAlso applies to loadouts and the default\ncontents: what is not allowed here is\nremoved from them.</English>
-            <Chinesesimp>允许装入此包的物品类型。\n\n仅医疗物品：ACE 治疗所用的所有物品，\n以及白名单中的物品。\n仅白名单：仅允许白名单中的物品。\n任何物品：所有物品和弹匣类物品。\n\n穿戴装备始终不能装入：\n制服、背心、头盔、眼镜和夜视仪。\n\n同样适用于配装和默认物品：\n不被允许的物品会从中移除。</Chinesesimp>
-        </Key>
-        <Key ID="STR_efak_core_Setting_ItemFilter_All">
-            <English>Anything</English>
-            <Chinesesimp>任何物品</Chinesesimp>
-        </Key>
-        <Key ID="STR_efak_core_Setting_ItemFilter_Medical">
-            <English>Medical items only</English>
-            <Chinesesimp>仅医疗物品</Chinesesimp>
-        </Key>
-        <Key ID="STR_efak_core_Setting_ItemFilter_List">
-            <English>Whitelist only</English>
-            <Chinesesimp>仅白名单</Chinesesimp>
-        </Key>
-        <Key ID="STR_efak_core_Setting_Whitelist">
-            <English>Whitelist</English>
-            <Chinesesimp>白名单</Chinesesimp>
-        </Key>
-        <Key ID="STR_efak_core_Setting_Whitelist_Desc">
-            <English>Classnames, separated by commas.\n* stands for any text: greenmag_ammo_*\n\nWhitelist only: the only items allowed.\nMedical items only: allowed on top of\nevery medical item.</English>
-            <Chinesesimp>填写类名，以英文逗号分隔。\n* 代表任意文本，例如：greenmag_ammo_*\n\n仅白名单：只允许这些物品。\n仅医疗物品：除医疗物品外，\n额外允许这些物品。</Chinesesimp>
-        </Key>
-        <Key ID="STR_efak_core_Setting_Blacklist">
-            <English>Blacklist</English>
-            <Chinesesimp>黑名单</Chinesesimp>
-        </Key>
-        <Key ID="STR_efak_core_Setting_Blacklist_Desc">
-            <English>Classnames, separated by commas.\n* stands for any text: greenmag_ammo_*\n\nThese never go into this kit, whatever\nthe filter says - not by hand, not from\na loadout and not from the default\ncontents.</English>
-            <Chinesesimp>填写类名，以英文逗号分隔。\n* 代表任意文本，例如：greenmag_ammo_*\n\n无论筛选规则如何，这些物品都不能装入此包，\n无论是手动装入、来自配装还是默认物品。</Chinesesimp>
-        </Key>
-        <Key ID="STR_efak_core_Setting_ItemActions">
-            <English>Show single item interactions</English>
-            <Chinesesimp>显示单项物品交互</Chinesesimp>
-        </Key>
-        <Key ID="STR_efak_core_Setting_ItemActions_Desc">
-            <English>Lists every item of this kit in the ACE\ninteraction menu, so a single stack can\nbe taken out from there.\n\nOff: the kit only offers Open, Unpack\neverything and Quick access - a full kit\nwould otherwise fill the screen.</English>
-            <Chinesesimp>在 ACE 交互菜单中列出此包的所有物品，\n可直接从菜单取出某种物品的整组数量。\n\n关闭：仅显示打开、全部取出和快速取用，\n避免装满的包占满整个交互菜单。</Chinesesimp>
-        </Key>
-        <Key ID="STR_efak_core_Setting_DirectUse">
-            <English>Use items without unpacking</English>
-            <Chinesesimp>无需取出即可使用物品</Chinesesimp>
-        </Key>
-        <Key ID="STR_efak_core_Setting_DirectUse_Desc">
-            <English>ACE interactions see the items inside\nas if they were carried loose: earplugs,\ncable ties, spray paint, a wire cutter -\nfrom any mod, no unpacking first.\n\nWhat an action uses comes out of the kit.\nNot for magazines or worn items.</English>
-            <Chinesesimp>ACE 交互会将包内物品视为随身散装物品：\n耳塞、扎带、喷漆、剪线钳等，\n支持任何模组的物品，无需先取出。\n\n操作消耗的物品会从包内扣除。\n不适用于弹匣类物品和穿戴装备。</Chinesesimp>
-        </Key>
-        <Key ID="STR_efak_core_Setting_InteractWithOthers">
-            <English>Open other units' kits</English>
-            <Chinesesimp>打开其他单位的包</Chinesesimp>
-        </Key>
-        <Key ID="STR_efak_core_Setting_InteractWithOthers_Desc">
-            <English>Shows the kits a unit carries in that\nunit's ACE interaction menu, so another\nplayer can open them and take items out.\n\nOnly the interaction menu. Whose supplies\nACE treatments use is decided by ACE's\nshared equipment setting.</English>
-            <Chinesesimp>在其他单位的 ACE 交互菜单中\n显示其携带的包，让玩家可以打开并取出物品。\n\n仅影响交互菜单。ACE 治疗使用谁的物资，\n仍由 ACE 共享装备设置决定。</Chinesesimp>
-        </Key>
-        <Key ID="STR_efak_core_Setting_InteractWithAwake">
-            <English>Open kits of conscious units</English>
-            <Chinesesimp>打开清醒单位的包</Chinesesimp>
-        </Key>
-        <Key ID="STR_efak_core_Setting_InteractWithAwake_Desc">
-            <English>Needs "Open other units kits".\n\nOff: another unit's kits only show while\nit is unconscious, the way you would\nsearch a casualty.\nOn: they always show.</English>
-            <Chinesesimp>需要开启“打开其他单位的包”。\n\n关闭：仅在其他单位昏迷时显示其包，\n如同搜寻伤员身上的物资。\n开启：始终显示。</Chinesesimp>
-        </Key>
-        <Key ID="STR_efak_core_Setting_Capacity">
+        <Key ID="STR_efak_core_Capacity">
             <English>Capacity</English>
             <Chinesesimp>容量</Chinesesimp>
-        </Key>
-        <Key ID="STR_efak_core_Setting_Capacity_Desc">
-            <English>How much this kit holds, in the same\nmass units as the inventory.\n\nOnly limits packing: lowering it never\nthrows anything out of a kit.</English>
-            <Chinesesimp>此包能容纳的物品总量，\n使用与物品栏相同的质量单位。\n\n仅限制装入：降低容量不会移除已有物品。</Chinesesimp>
-        </Key>
-        <Key ID="STR_efak_core_Setting_DefaultContents">
-            <English>Default contents</English>
-            <Chinesesimp>默认物品</Chinesesimp>
-        </Key>
-        <Key ID="STR_efak_core_Setting_DefaultContents_Desc">
-            <English>What a new kit starts with.\n\nFormat: classname, then amount:\nACE_morphine 2 ACE_tourniquet 1\n\nThe old form still works too:\n[['ACE_morphine',2],['ACE_tourniquet',1]]\n\nThe DEBUG setting copies a backpack in\nthis format for you.</English>
-            <Chinesesimp>新包的初始物品。\n\n格式为类名后接数量：\nACE_morphine 2 ACE_tourniquet 1\n\n仍支持旧数组格式：\n[['ACE_morphine',2],['ACE_tourniquet',1]]\n\n调试设置可按此格式复制背包物品。</Chinesesimp>
-        </Key>
-        <Key ID="STR_efak_core_Setting_ForceContents">
-            <English>Force default contents</English>
-            <Chinesesimp>强制使用默认物品</Chinesesimp>
-        </Key>
-        <Key ID="STR_efak_core_Setting_ForceContents_Desc">
-            <English>Every kit of this type always starts\nwith the default contents - also when\nsomebody loads a loadout whose kit was\nchanged: arsenal, respawn, Zeus, editor.\n\nSo a loadout you hand out always comes\nwith complete kits. Add Arsenal editing:\nNothing to keep players from changing\nthem in the arsenal as well.</English>
-            <Chinesesimp>此类型的包始终以默认物品初始化，\n即使加载的配装曾修改过包内物品：\n适用于军械库、重生、宙斯和编辑器。\n\n确保发放的配装始终带有完整的包。\n同时将“军械库编辑权限”设为“禁止编辑”，\n还可阻止玩家在军械库中修改。</Chinesesimp>
-        </Key>
-        <Key ID="STR_efak_core_Setting_LimitToDefaults">
-            <English>Pack up to the default contents only</English>
-            <Chinesesimp>仅允许补充至默认配置</Chinesesimp>
-        </Key>
-        <Key ID="STR_efak_core_Setting_LimitToDefaults_Desc">
-            <English>Items can only be packed up to the\namount the default contents hold, and\nnothing that is not in them.\n\nPack all at a medical crate fills the\nkit back up to its default contents.\n\nApplies to the kit window, the arsenal\nand loadouts.</English>
-            <Chinesesimp>只能装入默认配置中列出的物品，\n且数量不能超过默认配置。\n\n在医疗箱旁使用全部装入，\n可将包补充至默认配置。\n\n适用于包窗口、军械库和配装。</Chinesesimp>
-        </Key>
-        <Key ID="STR_efak_core_Setting_ArsenalEditing">
-            <English>Arsenal editing</English>
-            <Chinesesimp>军械库编辑权限</Chinesesimp>
-        </Key>
-        <Key ID="STR_efak_core_Setting_ArsenalEditing_Desc">
-            <English>What players may change about this kit\nin the kits tab of the ACE Arsenal.\n\nRemove and add: everything.\nRemove only: take items out, or reset\nthe kit to its default contents.\nNothing: the kit is greyed out in the\ntab and stays as it is.\n\nLoading a loadout in the arsenal follows\nthe same rule. The Eden editor may always\nchange everything.</English>
-            <Chinesesimp>玩家在 ACE 军械库的包选项卡中\n可以进行哪些修改。\n\n允许增减：不限制修改。\n仅允许取出：可取出物品，\n也可将此包重置为默认物品。\n禁止编辑：此包在选项卡中显示为灰色，\n保留现有物品。\n\n在军械库加载配装时也遵循相同规则。\n伊甸编辑器始终允许所有修改。</Chinesesimp>
-        </Key>
-        <Key ID="STR_efak_core_Setting_ArsenalEditing_All">
-            <English>Remove and add</English>
-            <Chinesesimp>允许增减</Chinesesimp>
-        </Key>
-        <Key ID="STR_efak_core_Setting_ArsenalEditing_Remove">
-            <English>Remove only</English>
-            <Chinesesimp>仅允许取出</Chinesesimp>
-        </Key>
-        <Key ID="STR_efak_core_Setting_ArsenalEditing_Nothing">
-            <English>Nothing</English>
-            <Chinesesimp>禁止编辑</Chinesesimp>
-        </Key>
-        <Key ID="STR_efak_core_Setting_RemoveWhenEmpty">
-            <English>Remove when empty</English>
-            <Chinesesimp>空包自动移除</Chinesesimp>
-        </Key>
-        <Key ID="STR_efak_core_Setting_RemoveWhenEmpty_Desc">
-            <English>The kit disappears once the last item\nis taken out.</English>
-            <Chinesesimp>取出最后一件物品后，包会消失。</Chinesesimp>
         </Key>
         <Key ID="STR_efak_core_Container_Auto">
             <English>Automatic</English>
             <Chinesesimp>自动</Chinesesimp>
         </Key>
+        <Key ID="STR_efak_core_Container_Backpack">
+            <English>Backpack</English>
+            <Chinesesimp>背包</Chinesesimp>
+        </Key>
         <Key ID="STR_efak_core_Container_Player">
             <English>Player's choice</English>
             <Chinesesimp>由玩家选择</Chinesesimp>
-        </Key>
-        <Key ID="STR_efak_core_Setting_UnloadContainer">
-            <English>Unload container</English>
-            <Chinesesimp>取出后存放位置</Chinesesimp>
-        </Key>
-        <Key ID="STR_efak_core_Setting_UnloadContainer_Desc">
-            <English>Where items taken out of this kit go.\n\nPlayer's choice: each player picks it\nin the kit window.\n\nAnything else is decided for everyone,\nand the box in the kit window is locked -\nfor example a medic bag that is only\never unloaded into the backpack.\n\nWhat does not fit there still goes into\nthe other clothing before the ground.</English>
-            <Chinesesimp>从此包取出的物品放到哪里。\n\n由玩家选择：每名玩家在包窗口中自行选择。\n\n其他选项会为所有玩家固定存放位置，\n并锁定包窗口中的选项。\n例如，指定医疗包的物品优先取出到背包。\n\n该处放不下的物品仍会先尝试其他随身容器，\n最后才放到地面。</Chinesesimp>
         </Key>
         <Key ID="STR_efak_core_Container_Uniform">
             <English>Uniform</English>
@@ -213,33 +65,37 @@
             <English>Vest</English>
             <Chinesesimp>背心</Chinesesimp>
         </Key>
-        <Key ID="STR_efak_core_Container_Backpack">
-            <English>Backpack</English>
-            <Chinesesimp>背包</Chinesesimp>
+        <Key ID="STR_efak_core_Debug_Copied">
+            <English>%1 entries, %2 mass - copied to the clipboard</English>
+            <Chinesesimp>%1 个条目，总重量 %2，已复制到剪贴板</Chinesesimp>
         </Key>
-        <Key ID="STR_efak_core_Action_UnpackAll">
-            <English>Unpack everything</English>
-            <Chinesesimp>全部取出</Chinesesimp>
+        <Key ID="STR_efak_core_Debug_Empty">
+            <English>Backpack is empty.</English>
+            <Chinesesimp>背包为空。</Chinesesimp>
         </Key>
-        <Key ID="STR_efak_core_Action_ShowContents">
-            <English>Quick access</English>
-            <Chinesesimp>快速取用</Chinesesimp>
+        <Key ID="STR_efak_core_Debug_NoBackpack">
+            <English>No backpack. Put one on and fill it with what the kit should hold.</English>
+            <Chinesesimp>未携带背包。请装备背包并放入此包应有的物品。</Chinesesimp>
         </Key>
-        <Key ID="STR_efak_core_Capacity">
-            <English>Capacity</English>
-            <Chinesesimp>容量</Chinesesimp>
+        <Key ID="STR_efak_core_Debug_Title">
+            <English>Kit contents debug</English>
+            <Chinesesimp>包内物品调试</Chinesesimp>
+        </Key>
+        <Key ID="STR_efak_core_DroppedOnGround">
+            <English>No room for %1x %2 - dropped on the ground</English>
+            <Chinesesimp>没有空间存放 %1 个 %2，已放到地面</Chinesesimp>
         </Key>
         <Key ID="STR_efak_core_Empty">
             <English>Empty</English>
             <Chinesesimp>空</Chinesesimp>
         </Key>
-        <Key ID="STR_efak_core_Error_PackingDisabled">
-            <English>Packing into kits is switched off</English>
-            <Chinesesimp>已禁用向包内装入物品</Chinesesimp>
+        <Key ID="STR_efak_core_Error_Blacklisted">
+            <English>This kit's blacklist keeps that out</English>
+            <Chinesesimp>此物品在该包的黑名单中</Chinesesimp>
         </Key>
-        <Key ID="STR_efak_core_Error_NoNesting">
-            <English>A kit does not fit into another kit</English>
-            <Chinesesimp>不能将包装入另一个包</Chinesesimp>
+        <Key ID="STR_efak_core_Error_DefaultsReached">
+            <English>The kit already holds as many as its default contents</English>
+            <Chinesesimp>此物品已达到默认配置数量</Chinesesimp>
         </Key>
         <Key ID="STR_efak_core_Error_ItemNotAllowed">
             <English>That does not belong in this kit</English>
@@ -249,41 +105,29 @@
             <English>Only medical items fit in this kit</English>
             <Chinesesimp>此包只能存放医疗物品</Chinesesimp>
         </Key>
-        <Key ID="STR_efak_core_Error_TypeNotAllowed">
-            <English>Not the kind of item this one is made for</English>
-            <Chinesesimp>此包不支持这种物品类型</Chinesesimp>
+        <Key ID="STR_efak_core_Error_NoNesting">
+            <English>A kit does not fit into another kit</English>
+            <Chinesesimp>不能将包装入另一个包</Chinesesimp>
         </Key>
-        <Key ID="STR_efak_core_Error_Blacklisted">
-            <English>This kit's blacklist keeps that out</English>
-            <Chinesesimp>此物品在该包的黑名单中</Chinesesimp>
-        </Key>
-        <Key ID="STR_efak_core_Error_NotWhitelisted">
-            <English>Only whitelisted items fit in this kit</English>
-            <Chinesesimp>此包只能存放白名单中的物品</Chinesesimp>
+        <Key ID="STR_efak_core_Error_NotEnoughSpace">
+            <English>Not enough space left in the kit</English>
+            <Chinesesimp>包内剩余空间不足</Chinesesimp>
         </Key>
         <Key ID="STR_efak_core_Error_NotInDefaults">
             <English>Not part of this kit's default contents</English>
             <Chinesesimp>此物品不在该包的默认配置中</Chinesesimp>
         </Key>
-        <Key ID="STR_efak_core_Error_DefaultsReached">
-            <English>The kit already holds as many as its default contents</English>
-            <Chinesesimp>此物品已达到默认配置数量</Chinesesimp>
+        <Key ID="STR_efak_core_Error_NotWhitelisted">
+            <English>Only whitelisted items fit in this kit</English>
+            <Chinesesimp>此包只能存放白名单中的物品</Chinesesimp>
         </Key>
-        <Key ID="STR_efak_core_Tooltip_Amount">
-            <English>Amount</English>
-            <Chinesesimp>数量</Chinesesimp>
+        <Key ID="STR_efak_core_Error_PackingDisabled">
+            <English>Packing into kits is switched off</English>
+            <Chinesesimp>已禁用向包内装入物品</Chinesesimp>
         </Key>
-        <Key ID="STR_efak_core_Tooltip_Mass">
-            <English>Mass</English>
-            <Chinesesimp>重量</Chinesesimp>
-        </Key>
-        <Key ID="STR_efak_core_Tooltip_TotalMass">
-            <English>Total mass</English>
-            <Chinesesimp>总重量</Chinesesimp>
-        </Key>
-        <Key ID="STR_efak_core_Error_NotEnoughSpace">
-            <English>Not enough space left in the kit</English>
-            <Chinesesimp>包内剩余空间不足</Chinesesimp>
+        <Key ID="STR_efak_core_Error_TypeNotAllowed">
+            <English>Not the kind of item this one is made for</English>
+            <Chinesesimp>此包不支持这种物品类型</Chinesesimp>
         </Key>
         <Key ID="STR_efak_core_Keybind_OpenPouch">
             <English>Open first kit</English>
@@ -301,17 +145,77 @@
             <English>Opens the quick access window for the first kit you are carrying.</English>
             <Chinesesimp>打开你携带的第一个包的快速取用窗口。</Chinesesimp>
         </Key>
-        <Key ID="STR_efak_core_Action_OpenKit">
-            <English>Open</English>
-            <Chinesesimp>打开</Chinesesimp>
+        <Key ID="STR_efak_core_NoServer_Short">
+            <English>No answer from the server - this mod has to be loaded on the server too, in the same version</English>
+            <Chinesesimp>服务器未响应，服务器也必须加载相同版本的此模组</Chinesesimp>
         </Key>
-        <Key ID="STR_efak_core_Setting_DoubleClickOpen">
-            <English>Open on double click</English>
-            <Chinesesimp>双击打开</Chinesesimp>
+        <Key ID="STR_efak_core_Preset_Fixed">
+            <English>Force everything (fixed kits)</English>
+            <Chinesesimp>强制全部规则（固定配置）</Chinesesimp>
         </Key>
-        <Key ID="STR_efak_core_Setting_DoubleClickOpen_Desc">
-            <English>Double clicking a kit in the inventory\nopens it.\n\nThe Open entry in the right click menu\nworks either way.</English>
-            <Chinesesimp>双击物品栏中的包即可打开。\n\n无论此设置是否开启，\n都可使用右键菜单中的“打开”。</Chinesesimp>
+        <Key ID="STR_efak_core_Preset_Hardcore">
+            <English>Hardcore</English>
+            <Chinesesimp>硬核</Chinesesimp>
+        </Key>
+        <Key ID="STR_efak_core_Preset_HardcorePlus">
+            <English>Hardcore+</English>
+            <Chinesesimp>硬核+</Chinesesimp>
+        </Key>
+        <Key ID="STR_efak_core_Preset_None">
+            <English>Choose to apply...</English>
+            <Chinesesimp>选择并应用……</Chinesesimp>
+        </Key>
+        <Key ID="STR_efak_core_Preset_Normal">
+            <English>Normal</English>
+            <Chinesesimp>普通</Chinesesimp>
+        </Key>
+        <Key ID="STR_efak_core_Preset_Sandbox">
+            <English>Players can do everything</English>
+            <Chinesesimp>完全自由</Chinesesimp>
+        </Key>
+        <Key ID="STR_efak_core_Setting_AllowNesting">
+            <English>Allow kits inside kits</English>
+            <Chinesesimp>允许在包内存放其他包</Chinesesimp>
+        </Key>
+        <Key ID="STR_efak_core_Setting_AllowNesting_Desc">
+            <English>Lets a kit go inside another kit.\n\nOff by default: nesting folds any amount\nof gear into a single item.</English>
+            <Chinesesimp>允许将一个包装入另一个包。\n\n默认关闭：嵌套可将任意数量的装备\n收纳到单件物品中。</Chinesesimp>
+        </Key>
+        <Key ID="STR_efak_core_Setting_ArsenalEditing">
+            <English>Arsenal editing</English>
+            <Chinesesimp>军械库编辑权限</Chinesesimp>
+        </Key>
+        <Key ID="STR_efak_core_Setting_ArsenalEditing_All">
+            <English>Remove and add</English>
+            <Chinesesimp>允许增减</Chinesesimp>
+        </Key>
+        <Key ID="STR_efak_core_Setting_ArsenalEditing_Desc">
+            <English>What players may change about this kit\nin the kits tab of the ACE Arsenal.\n\nRemove and add: everything.\nRemove only: take items out, or reset\nthe kit to its default contents.\nNothing: the kit is greyed out in the\ntab and stays as it is.\n\nLoading a loadout in the arsenal follows\nthe same rule. The Eden editor may always\nchange everything.</English>
+            <Chinesesimp>玩家在 ACE 军械库的包选项卡中\n可以进行哪些修改。\n\n允许增减：不限制修改。\n仅允许取出：可取出物品，\n也可将此包重置为默认物品。\n禁止编辑：此包在选项卡中显示为灰色，\n保留现有物品。\n\n在军械库加载配装时也遵循相同规则。\n伊甸编辑器始终允许所有修改。</Chinesesimp>
+        </Key>
+        <Key ID="STR_efak_core_Setting_ArsenalEditing_Nothing">
+            <English>Nothing</English>
+            <Chinesesimp>禁止编辑</Chinesesimp>
+        </Key>
+        <Key ID="STR_efak_core_Setting_ArsenalEditing_Remove">
+            <English>Remove only</English>
+            <Chinesesimp>仅允许取出</Chinesesimp>
+        </Key>
+        <Key ID="STR_efak_core_Setting_Blacklist">
+            <English>Blacklist</English>
+            <Chinesesimp>黑名单</Chinesesimp>
+        </Key>
+        <Key ID="STR_efak_core_Setting_Blacklist_Desc">
+            <English>Classnames, separated by commas.\n* stands for any text: greenmag_ammo_*\n\nThese never go into this kit, whatever\nthe filter says - not by hand, not from\na loadout and not from the default\ncontents.</English>
+            <Chinesesimp>填写类名，以英文逗号分隔。\n* 代表任意文本，例如：greenmag_ammo_*\n\n无论筛选规则如何，这些物品都不能装入此包，\n无论是手动装入、来自配装还是默认物品。</Chinesesimp>
+        </Key>
+        <Key ID="STR_efak_core_Setting_Capacity">
+            <English>Capacity</English>
+            <Chinesesimp>容量</Chinesesimp>
+        </Key>
+        <Key ID="STR_efak_core_Setting_Capacity_Desc">
+            <English>How much this kit holds, in the same\nmass units as the inventory.\n\nOnly limits packing: lowering it never\nthrows anything out of a kit.</English>
+            <Chinesesimp>此包能容纳的物品总量，\n使用与物品栏相同的质量单位。\n\n仅限制装入：降低容量不会移除已有物品。</Chinesesimp>
         </Key>
         <Key ID="STR_efak_core_Setting_Capacity_Reference">
             <English>For comparison:</English>
@@ -325,49 +229,89 @@
             <English>Writes kit contents for you.\n\n1. Switch on\n2. Fill a backpack with what a kit\n   should hold\n3. Paste into a kit's default contents\n\nEvery 10 seconds the backpack contents\nare copied to your clipboard in exactly\nthat format, and shown as a hint.</English>
             <Chinesesimp>帮助生成包内物品配置。\n\n1. 开启此选项\n2. 在背包中放入此包应有的物品\n3. 粘贴到包的默认物品设置中\n\n每隔 10 秒，会按所需格式将背包物品\n复制到剪贴板，并显示提示。</Chinesesimp>
         </Key>
-        <Key ID="STR_efak_core_Debug_Title">
-            <English>Kit contents debug</English>
-            <Chinesesimp>包内物品调试</Chinesesimp>
+        <Key ID="STR_efak_core_Setting_DefaultContents">
+            <English>Default contents</English>
+            <Chinesesimp>默认物品</Chinesesimp>
         </Key>
-        <Key ID="STR_efak_core_Debug_NoBackpack">
-            <English>No backpack. Put one on and fill it with what the kit should hold.</English>
-            <Chinesesimp>未携带背包。请装备背包并放入此包应有的物品。</Chinesesimp>
+        <Key ID="STR_efak_core_Setting_DefaultContents_Desc">
+            <English>What a new kit starts with.\n\nFormat: classname, then amount:\nACE_morphine 2 ACE_tourniquet 1\n\nThe old form still works too:\n[['ACE_morphine',2],['ACE_tourniquet',1]]\n\nThe DEBUG setting copies a backpack in\nthis format for you.</English>
+            <Chinesesimp>新包的初始物品。\n\n格式为类名后接数量：\nACE_morphine 2 ACE_tourniquet 1\n\n仍支持旧数组格式：\n[['ACE_morphine',2],['ACE_tourniquet',1]]\n\n调试设置可按此格式复制背包物品。</Chinesesimp>
         </Key>
-        <Key ID="STR_efak_core_Debug_Empty">
-            <English>Backpack is empty.</English>
-            <Chinesesimp>背包为空。</Chinesesimp>
+        <Key ID="STR_efak_core_Setting_DirectUse">
+            <English>Use items without unpacking</English>
+            <Chinesesimp>无需取出即可使用物品</Chinesesimp>
         </Key>
-        <Key ID="STR_efak_core_Debug_Copied">
-            <English>%1 entries, %2 mass - copied to the clipboard</English>
-            <Chinesesimp>%1 个条目，总重量 %2，已复制到剪贴板</Chinesesimp>
+        <Key ID="STR_efak_core_Setting_DirectUse_Desc">
+            <English>ACE interactions see the items inside\nas if they were carried loose: earplugs,\ncable ties, spray paint, a wire cutter -\nfrom any mod, no unpacking first.\n\nWhat an action uses comes out of the kit.\nNot for magazines or worn items.</English>
+            <Chinesesimp>ACE 交互会将包内物品视为随身散装物品：\n耳塞、扎带、喷漆、剪线钳等，\n支持任何模组的物品，无需先取出。\n\n操作消耗的物品会从包内扣除。\n不适用于弹匣类物品和穿戴装备。</Chinesesimp>
         </Key>
-        <Key ID="STR_efak_core_Setting_TypeName">
-            <English>Name</English>
-            <Chinesesimp>名称</Chinesesimp>
+        <Key ID="STR_efak_core_Setting_DoubleClickOpen">
+            <English>Open on double click</English>
+            <Chinesesimp>双击打开</Chinesesimp>
         </Key>
-        <Key ID="STR_efak_core_Setting_TypeName_Desc">
-            <English>What kits of this type are called -\nin the kit window, the inventory, the\nACE menu and the arsenal.\n\nFilled in with the usual name. A kit a\nplayer gave a name of its own keeps it.</English>
-            <Chinesesimp>此类型包在包窗口、物品栏、\nACE 菜单和军械库中显示的名称。\n\n初始值为默认名称。\n玩家为单个包设置的自定义名称会保留。</Chinesesimp>
+        <Key ID="STR_efak_core_Setting_DoubleClickOpen_Desc">
+            <English>Double clicking a kit in the inventory\nopens it.\n\nThe Open entry in the right click menu\nworks either way.</English>
+            <Chinesesimp>双击物品栏中的包即可打开。\n\n无论此设置是否开启，\n都可使用右键菜单中的“打开”。</Chinesesimp>
         </Key>
-        <Key ID="STR_efak_core_3DEN_CrateName_Tooltip">
-            <English>A name for every kit of this type in this\ncontainer - shown wherever the kit is,\nlike a name a player gives it.\nEmpty: the usual name.</English>
-            <Chinesesimp>为此容器中该类型的所有包命名。\n与玩家设置的自定义名称一样，\n会在所有显示此包的位置生效。\n留空则使用默认名称。</Chinesesimp>
+        <Key ID="STR_efak_core_Setting_EnablePacking">
+            <English>Allow packing in the kit window</English>
+            <Chinesesimp>允许在包窗口中装入物品</Chinesesimp>
         </Key>
-        <Key ID="STR_efak_core_Action_Drop">
-            <English>Drop on the ground</English>
-            <Chinesesimp>放到地面</Chinesesimp>
+        <Key ID="STR_efak_core_Setting_EnablePacking_Desc">
+            <English>Lets players put items into this kit by\nhand, in the window that opens a kit.\n\nTaking items out always works.</English>
+            <Chinesesimp>允许玩家在包窗口中手动装入物品。\n\n取出物品始终可用。</Chinesesimp>
         </Key>
-        <Key ID="STR_efak_core_Action_Wear">
-            <English>Put on: %1</English>
-            <Chinesesimp>穿戴：%1</Chinesesimp>
+        <Key ID="STR_efak_core_Setting_ForceContents">
+            <English>Force default contents</English>
+            <Chinesesimp>强制使用默认物品</Chinesesimp>
         </Key>
-        <Key ID="STR_efak_core_NoServer_Short">
-            <English>No answer from the server - this mod has to be loaded on the server too, in the same version</English>
-            <Chinesesimp>服务器未响应，服务器也必须加载相同版本的此模组</Chinesesimp>
+        <Key ID="STR_efak_core_Setting_ForceContents_Desc">
+            <English>Every kit of this type always starts\nwith the default contents - also when\nsomebody loads a loadout whose kit was\nchanged: arsenal, respawn, Zeus, editor.\n\nSo a loadout you hand out always comes\nwith complete kits. Add Arsenal editing:\nNothing to keep players from changing\nthem in the arsenal as well.</English>
+            <Chinesesimp>此类型的包始终以默认物品初始化，\n即使加载的配装曾修改过包内物品：\n适用于军械库、重生、宙斯和编辑器。\n\n确保发放的配装始终带有完整的包。\n同时将“军械库编辑权限”设为“禁止编辑”，\n还可阻止玩家在军械库中修改。</Chinesesimp>
         </Key>
-        <Key ID="STR_efak_core_Sync_NoServer">
-            <English>%1: no answer from the server. The mod has to be loaded on the server too, in the same version - until then kits stay empty and are never prepared.</English>
-            <Chinesesimp>%1：服务器未响应。服务器也必须加载相同版本的此模组，否则包会保持为空且无法完成初始化。</Chinesesimp>
+        <Key ID="STR_efak_core_Setting_InteractWithAwake">
+            <English>Open kits of conscious units</English>
+            <Chinesesimp>打开清醒单位的包</Chinesesimp>
+        </Key>
+        <Key ID="STR_efak_core_Setting_InteractWithAwake_Desc">
+            <English>Needs "Open other units kits".\n\nOff: another unit's kits only show while\nit is unconscious, the way you would\nsearch a casualty.\nOn: they always show.</English>
+            <Chinesesimp>需要开启“打开其他单位的包”。\n\n关闭：仅在其他单位昏迷时显示其包，\n如同搜寻伤员身上的物资。\n开启：始终显示。</Chinesesimp>
+        </Key>
+        <Key ID="STR_efak_core_Setting_InteractWithOthers">
+            <English>Open other units' kits</English>
+            <Chinesesimp>打开其他单位的包</Chinesesimp>
+        </Key>
+        <Key ID="STR_efak_core_Setting_InteractWithOthers_Desc">
+            <English>Shows the kits a unit carries in that\nunit's ACE interaction menu, so another\nplayer can open them and take items out.\n\nOnly the interaction menu. Whose supplies\nACE treatments use is decided by ACE's\nshared equipment setting.</English>
+            <Chinesesimp>在其他单位的 ACE 交互菜单中\n显示其携带的包，让玩家可以打开并取出物品。\n\n仅影响交互菜单。ACE 治疗使用谁的物资，\n仍由 ACE 共享装备设置决定。</Chinesesimp>
+        </Key>
+        <Key ID="STR_efak_core_Setting_ItemActions">
+            <English>Show single item interactions</English>
+            <Chinesesimp>显示单项物品交互</Chinesesimp>
+        </Key>
+        <Key ID="STR_efak_core_Setting_ItemActions_Desc">
+            <English>Lists every item of this kit in the ACE\ninteraction menu, so a single stack can\nbe taken out from there.\n\nOff: the kit only offers Open, Unpack\neverything and Quick access - a full kit\nwould otherwise fill the screen.</English>
+            <Chinesesimp>在 ACE 交互菜单中列出此包的所有物品，\n可直接从菜单取出某种物品的整组数量。\n\n关闭：仅显示打开、全部取出和快速取用，\n避免装满的包占满整个交互菜单。</Chinesesimp>
+        </Key>
+        <Key ID="STR_efak_core_Setting_ItemFilter">
+            <English>Allowed items</English>
+            <Chinesesimp>允许存放的物品</Chinesesimp>
+        </Key>
+        <Key ID="STR_efak_core_Setting_ItemFilter_All">
+            <English>Anything</English>
+            <Chinesesimp>任何物品</Chinesesimp>
+        </Key>
+        <Key ID="STR_efak_core_Setting_ItemFilter_Desc">
+            <English>Which items may go into this kit.\n\nMedical items only: everything ACE\ntreatments use, plus the whitelist.\nWhitelist only: the whitelist, nothing else.\nAnything: every item and magazine.\n\nWorn gear never goes in - uniforms,\nvests, helmets, glasses, night vision.\n\nAlso applies to loadouts and the default\ncontents: what is not allowed here is\nremoved from them.</English>
+            <Chinesesimp>允许装入此包的物品类型。\n\n仅医疗物品：ACE 治疗所用的所有物品，\n以及白名单中的物品。\n仅白名单：仅允许白名单中的物品。\n任何物品：所有物品和弹匣类物品。\n\n穿戴装备始终不能装入：\n制服、背心、头盔、眼镜和夜视仪。\n\n同样适用于配装和默认物品：\n不被允许的物品会从中移除。</Chinesesimp>
+        </Key>
+        <Key ID="STR_efak_core_Setting_ItemFilter_List">
+            <English>Whitelist only</English>
+            <Chinesesimp>仅白名单</Chinesesimp>
+        </Key>
+        <Key ID="STR_efak_core_Setting_ItemFilter_Medical">
+            <English>Medical items only</English>
+            <Chinesesimp>仅医疗物品</Chinesesimp>
         </Key>
         <Key ID="STR_efak_core_Setting_KitWeight">
             <English>Contents weight</English>
@@ -377,21 +321,77 @@
             <English>How much of what this kit holds you\nfeel.\n\n0%: the kit weighs what the empty kit\nweighs, full or empty.\n\n100%: everything inside weighs what it\nweighs, packed by hand or set up as\ndefault contents.\n\nBelow 100% takes the edge off, above it\nmakes a stuffed kit hurt.\n\nNeeds ACE movement. Counts towards ACE\nweight and fatigue.</English>
             <Chinesesimp>此包内容物计入携带重量的比例。\n\n0%：无论装满还是空着，\n都只计算空包自身重量。\n\n100%：包内物品按实际重量计算，\n无论是手动装入还是默认物品。\n\n低于 100% 可减轻负担，\n高于 100% 会增加装满时的负担。\n\n需要 ACE 移动模块，\n会计入 ACE 重量和疲劳计算。</Chinesesimp>
         </Key>
-        <Key ID="STR_efak_core_3DEN_Category">
-            <English>Enhanced First Aid Kits</English>
-            <Chinesesimp>增强急救包</Chinesesimp>
+        <Key ID="STR_efak_core_Setting_LimitToDefaults">
+            <English>Pack up to the default contents only</English>
+            <Chinesesimp>仅允许补充至默认配置</Chinesesimp>
         </Key>
-        <Key ID="STR_efak_core_3DEN_KitContents">
-            <English>Kit contents</English>
-            <Chinesesimp>包内物品</Chinesesimp>
+        <Key ID="STR_efak_core_Setting_LimitToDefaults_Desc">
+            <English>Items can only be packed up to the\namount the default contents hold, and\nnothing that is not in them.\n\nPack all at a medical crate fills the\nkit back up to its default contents.\n\nApplies to the kit window, the arsenal\nand loadouts.</English>
+            <Chinesesimp>只能装入默认配置中列出的物品，\n且数量不能超过默认配置。\n\n在医疗箱旁使用全部装入，\n可将包补充至默认配置。\n\n适用于包窗口、军械库和配装。</Chinesesimp>
         </Key>
-        <Key ID="STR_efak_core_3DEN_KitContents_Tooltip">
-            <English>What this unit's first aid kits hold when the mission starts.\nSet by the kits tab of the ACE Arsenal - edit the loadout there rather than here.\nEmpty: every kit starts with the default contents.</English>
-            <Chinesesimp>任务开始时，此单位急救包内的物品。\n由 ACE 军械库的包选项卡设置，请在那里编辑配装，不要在此处修改。\n留空：所有包使用默认物品初始化。</Chinesesimp>
+        <Key ID="STR_efak_core_Setting_Preset">
+            <English>Fast edit | Choose realism mode</English>
+            <Chinesesimp>快速设置 | 选择拟真模式</Chinesesimp>
         </Key>
-        <Key ID="STR_efak_core_3DEN_CrateContents_Tooltip">
-            <English>What every kit of this type in this container\nstarts with: classname, then amount, one\nafter another or one per line:\nACE_fieldDressing 6\nACE_tourniquet 2\n\nThe array form of the CBA settings works\ntoo. Empty: the kits get the default contents.</English>
-            <Chinesesimp>此容器中该类型所有包的初始物品：\n类名后接数量，可连续填写或每行一项：\nACE_fieldDressing 6\nACE_tourniquet 2\n\n也支持 CBA 设置中的数组格式。\n留空则使用默认物品。</Chinesesimp>
+        <Key ID="STR_efak_core_Setting_Preset_Desc">
+            <English>Changes the rules of all kits at once.\n\nPick a mode and press OK. Packing, arsenal\nediting, forced contents, kit weight,\nwhich kits treatments may use and how far\nfrom the medic a kit may lie are all set\nto match it. Then this box jumps back to\n&quot;Choose to apply...&quot; - it only applies a\nmode, it does not stay on. Every setting\ncan still be changed by hand afterwards.\n\nNever changed: capacities, default\ncontents, whitelists, blacklists and\nnames. Pouches of other mods keep their\nown item rules.\n\n\nPLAYERS CAN DO EVERYTHING\nAny item fits, kits go into kits, the\narsenal can add and remove, what is in a\nkit weighs nothing. Kits are used lying\nup to 3 m away, MFAK and MFAK+ up to 5 m.\n\nNORMAL\nThe mod's own defaults: MFAK and MFAK+\nare used lying up to 3 m away.\n\nHARDCORE\nThe arsenal can only take items out.\nKits are refilled only up to their\ndefault contents. What is in a kit\nweighs fully. MFAK and MFAK+ are unloaded\ninto the backpack, and a treatment cannot\nuse them until they are unpacked - not\nfrom the ground either.\n\nHARDCORE+\nHardcore, and also: every loadout brings\ncomplete kits, the arsenal cannot change\nkits at all, an empty kit is thrown away.\n\nFORCE EVERYTHING\nFixed kits, for groups that hand out\nloadouts: every loadout brings complete\nkits, the arsenal cannot change them, and\nnothing can be packed by hand.</English>
+            <Chinesesimp>一次性修改所有包的规则。\n\n选择模式后按确定，即可相应设置物品装入、\n军械库编辑、强制默认物品、内容物重量、\n治疗可使用的包以及地面包的可用距离。\n应用后此选项会回到“选择并应用……”，\n它只负责应用模式，不会保持选中状态。\n之后仍可手动修改每项设置。\n\n不会修改：容量、默认物品、白名单、\n黑名单和名称。其他模组的收纳包\n保留各自的物品规则。\n\n\n完全自由\n允许装入任何物品，允许包内嵌套，\n军械库可添加和移除物品，内容物不计重量。\n可使用 3 米内的地面包，\nMFAK 和 MFAK+ 的距离为 5 米。\n\n普通\n使用模组默认规则：\n可使用 3 米内的地面 MFAK 和 MFAK+。\n\n硬核\n军械库只能取出物品。\n只能补充至默认物品数量。\n内容物按实际重量计算。\nMFAK 和 MFAK+ 的物品优先取出到背包，\n必须先取出物品才能用于治疗，\n也不能直接使用地面包内物品。\n\n硬核+\n在硬核基础上：每次加载配装都获得完整的包，\n军械库完全不能修改包，空包会被移除。\n\n强制全部规则\n适用于统一发放配装的团队：\n每次加载配装都获得完整的包，\n军械库不能修改包，也不能手动装入物品。</Chinesesimp>
+        </Key>
+        <Key ID="STR_efak_core_Setting_RemoveWhenEmpty">
+            <English>Remove when empty</English>
+            <Chinesesimp>空包自动移除</Chinesesimp>
+        </Key>
+        <Key ID="STR_efak_core_Setting_RemoveWhenEmpty_Desc">
+            <English>The kit disappears once the last item\nis taken out.</English>
+            <Chinesesimp>取出最后一件物品后，包会消失。</Chinesesimp>
+        </Key>
+        <Key ID="STR_efak_core_Setting_TypeName">
+            <English>Name</English>
+            <Chinesesimp>名称</Chinesesimp>
+        </Key>
+        <Key ID="STR_efak_core_Setting_TypeName_Desc">
+            <English>What kits of this type are called -\nin the kit window, the inventory, the\nACE menu and the arsenal.\n\nFilled in with the usual name. A kit a\nplayer gave a name of its own keeps it.</English>
+            <Chinesesimp>此类型包在包窗口、物品栏、\nACE 菜单和军械库中显示的名称。\n\n初始值为默认名称。\n玩家为单个包设置的自定义名称会保留。</Chinesesimp>
+        </Key>
+        <Key ID="STR_efak_core_Setting_UnloadContainer">
+            <English>Unload container</English>
+            <Chinesesimp>取出后存放位置</Chinesesimp>
+        </Key>
+        <Key ID="STR_efak_core_Setting_UnloadContainer_Desc">
+            <English>Where items taken out of this kit go.\n\nPlayer's choice: each player picks it\nin the kit window.\n\nAnything else is decided for everyone,\nand the box in the kit window is locked -\nfor example a medic bag that is only\never unloaded into the backpack.\n\nWhat does not fit there still goes into\nthe other clothing before the ground.</English>
+            <Chinesesimp>从此包取出的物品放到哪里。\n\n由玩家选择：每名玩家在包窗口中自行选择。\n\n其他选项会为所有玩家固定存放位置，\n并锁定包窗口中的选项。\n例如，指定医疗包的物品优先取出到背包。\n\n该处放不下的物品仍会先尝试其他随身容器，\n最后才放到地面。</Chinesesimp>
+        </Key>
+        <Key ID="STR_efak_core_Setting_Whitelist">
+            <English>Whitelist</English>
+            <Chinesesimp>白名单</Chinesesimp>
+        </Key>
+        <Key ID="STR_efak_core_Setting_Whitelist_Desc">
+            <English>Classnames, separated by commas.\n* stands for any text: greenmag_ammo_*\n\nWhitelist only: the only items allowed.\nMedical items only: allowed on top of\nevery medical item.</English>
+            <Chinesesimp>填写类名，以英文逗号分隔。\n* 代表任意文本，例如：greenmag_ammo_*\n\n仅白名单：只允许这些物品。\n仅医疗物品：除医疗物品外，\n额外允许这些物品。</Chinesesimp>
+        </Key>
+        <Key ID="STR_efak_core_SubCategory_General">
+            <English>1) General</English>
+            <Chinesesimp>1) 常规</Chinesesimp>
+        </Key>
+        <Key ID="STR_efak_core_SubCategory_Top">
+            <English>0) Quick setup &amp; debug</English>
+            <Chinesesimp>0) 快速设置与调试</Chinesesimp>
+        </Key>
+        <Key ID="STR_efak_core_Sync_NoServer">
+            <English>%1: no answer from the server. The mod has to be loaded on the server too, in the same version - until then kits stay empty and are never prepared.</English>
+            <Chinesesimp>%1：服务器未响应。服务器也必须加载相同版本的此模组，否则包会保持为空且无法完成初始化。</Chinesesimp>
+        </Key>
+        <Key ID="STR_efak_core_Tooltip_Amount">
+            <English>Amount</English>
+            <Chinesesimp>数量</Chinesesimp>
+        </Key>
+        <Key ID="STR_efak_core_Tooltip_Mass">
+            <English>Mass</English>
+            <Chinesesimp>重量</Chinesesimp>
+        </Key>
+        <Key ID="STR_efak_core_Tooltip_TotalMass">
+            <English>Total mass</English>
+            <Chinesesimp>总重量</Chinesesimp>
         </Key>
     </Package>
 </Project>

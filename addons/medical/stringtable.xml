@@ -5,37 +5,9 @@
             <English>in %1</English>
             <Chinesesimp>位于 %1</Chinesesimp>
         </Key>
-        <Key ID="STR_efak_medical_Setting_UseFromKit">
-            <English>Treat out of this kit</English>
-            <Chinesesimp>直接使用包内物品治疗</Chinesesimp>
-        </Key>
-        <Key ID="STR_efak_medical_Setting_NearbyRange">
-            <English>Treat out of it lying nearby</English>
-            <Chinesesimp>使用附近地面包内物品的距离</Chinesesimp>
-        </Key>
-        <Key ID="STR_efak_medical_Setting_NearbyRange_Desc">
-            <English>How far from the medic a kit of this\ntype may lie on the ground and still be\nused for treatments, in meters - a bag\nset down next to the casualty.\n\n0: off, it has to be carried.\n\nOnly with &quot;Treat out of this kit&quot; on.</English>
-            <Chinesesimp>此类型的包放在地面时，医护兵可以\n直接使用其物品治疗的最大距离（米）。\n例如放在伤员旁的医疗包。\n\n0：禁用，必须随身携带。\n\n仅在开启“直接使用包内物品治疗”时生效。</Chinesesimp>
-        </Key>
-        <Key ID="STR_efak_medical_Setting_UseOrder_Ground">
-            <English>Kits on the ground first, then loose items, then carried kits</English>
-            <Chinesesimp>优先地面包，其次散装物品，最后随身包</Chinesesimp>
-        </Key>
-        <Key ID="STR_efak_medical_Setting_DropOrder">
-            <English>Drop key: which kit first</English>
-            <Chinesesimp>放下快捷键：优先放下的包</Chinesesimp>
-        </Key>
-        <Key ID="STR_efak_medical_Setting_DropOrder_Desc">
-            <English>Which of your kits the drop key and the\n&quot;Drop&quot; action put down first.</English>
-            <Chinesesimp>放下快捷键和“放下”操作\n优先将哪个包放到地面。</Chinesesimp>
-        </Key>
-        <Key ID="STR_efak_medical_Setting_DropOrder_Biggest">
-            <English>Biggest first</English>
-            <Chinesesimp>优先最大</Chinesesimp>
-        </Key>
-        <Key ID="STR_efak_medical_Setting_DropOrder_Smallest">
-            <English>Smallest first</English>
-            <Chinesesimp>优先最小</Chinesesimp>
+        <Key ID="STR_efak_medical_ItemCount_InKitGround">
+            <English>in %1 (on the ground)</English>
+            <Chinesesimp>位于 %1（地面）</Chinesesimp>
         </Key>
         <Key ID="STR_efak_medical_Keybind_DropKit">
             <English>Drop kit</English>
@@ -45,33 +17,33 @@
             <English>Puts your next kit down at your feet, to treat out of it lying there</English>
             <Chinesesimp>将下一个包放到脚边，以便直接使用地面包内物品治疗</Chinesesimp>
         </Key>
-        <Key ID="STR_efak_medical_ItemCount_InKitGround">
-            <English>in %1 (on the ground)</English>
-            <Chinesesimp>位于 %1（地面）</Chinesesimp>
+        <Key ID="STR_efak_medical_Setting_DropOrder">
+            <English>Drop key: which kit first</English>
+            <Chinesesimp>放下快捷键：优先放下的包</Chinesesimp>
         </Key>
-        <Key ID="STR_efak_medical_Setting_MarkNextSource">
-            <English>Medical menu: highlight the supply used next</English>
-            <Chinesesimp>医疗菜单：突出显示下次使用的物资来源</Chinesesimp>
+        <Key ID="STR_efak_medical_Setting_DropOrder_Biggest">
+            <English>Biggest first</English>
+            <Chinesesimp>优先最大</Chinesesimp>
         </Key>
-        <Key ID="STR_efak_medical_Setting_MarkNextSource_Desc">
-            <English>In the item counts of a treatment, the\nline the next one is taken from is\nframed: » 15 in MFAK «.\n\nYour inventory, the patient's, a kit or\na kit lying on the ground.</English>
-            <Chinesesimp>在治疗物品数量列表中，为下次使用的\n来源行添加标记：» 15 位于 MFAK «。\n\n来源可以是自己的物品栏、伤员物品栏、\n随身包或地面上的包。</Chinesesimp>
+        <Key ID="STR_efak_medical_Setting_DropOrder_Desc">
+            <English>Which of your kits the drop key and the\n&quot;Drop&quot; action put down first.</English>
+            <Chinesesimp>放下快捷键和“放下”操作\n优先将哪个包放到地面。</Chinesesimp>
         </Key>
-        <Key ID="STR_efak_medical_Setting_UseFromKit_Desc">
-            <English>Lets ACE treatments use what is inside\nkits of this type, without taking it out\nfirst.\n\nOff: this kit has to be opened and its\ncontents taken out before they can be\nused, and the medical menu does not\ncount them.</English>
-            <Chinesesimp>允许 ACE 治疗直接使用此类型包内的物品，\n无需先取出。\n\n关闭：必须打开此包并取出物品后\n才能使用，医疗菜单也不会统计\n这些物品。</Chinesesimp>
+        <Key ID="STR_efak_medical_Setting_DropOrder_Smallest">
+            <English>Smallest first</English>
+            <Chinesesimp>优先最小</Chinesesimp>
         </Key>
         <Key ID="STR_efak_medical_Setting_KitOwnerOrder">
             <English>Whose kits are used first</English>
             <Chinesesimp>优先使用谁的包</Chinesesimp>
         </Key>
-        <Key ID="STR_efak_medical_Setting_KitOwnerOrder_Desc">
-            <English>Whose kits a treatment reaches into\nfirst, the medic's or the patient's.\n\nLike ACE: the same order as ACE's\nshared equipment setting.\n\nThe patient's kits are never used\nwhere that setting allows the medic's\nsupplies only.</English>
-            <Chinesesimp>治疗时优先使用医护兵还是伤员的包。\n\n跟随 ACE：使用 ACE 共享装备设置\n所指定的顺序。\n\n若该设置仅允许使用医护兵的物资，\n则不会使用伤员的包。</Chinesesimp>
-        </Key>
         <Key ID="STR_efak_medical_Setting_KitOwnerOrder_Ace">
             <English>Like ACE (shared equipment)</English>
             <Chinesesimp>跟随 ACE（共享装备）</Chinesesimp>
+        </Key>
+        <Key ID="STR_efak_medical_Setting_KitOwnerOrder_Desc">
+            <English>Whose kits a treatment reaches into\nfirst, the medic's or the patient's.\n\nLike ACE: the same order as ACE's\nshared equipment setting.\n\nThe patient's kits are never used\nwhere that setting allows the medic's\nsupplies only.</English>
+            <Chinesesimp>治疗时优先使用医护兵还是伤员的包。\n\n跟随 ACE：使用 ACE 共享装备设置\n所指定的顺序。\n\n若该设置仅允许使用医护兵的物资，\n则不会使用伤员的包。</Chinesesimp>
         </Key>
         <Key ID="STR_efak_medical_Setting_KitOwnerOrder_Medic">
             <English>Medic's kits first</English>
@@ -85,6 +57,10 @@
             <English>Which kit is used first</English>
             <Chinesesimp>优先使用哪个包</Chinesesimp>
         </Key>
+        <Key ID="STR_efak_medical_Setting_KitSizeOrder_Biggest">
+            <English>Biggest kit first</English>
+            <Chinesesimp>优先最大的包</Chinesesimp>
+        </Key>
         <Key ID="STR_efak_medical_Setting_KitSizeOrder_Desc">
             <English>With several kits, which one a\ntreatment reaches into first.\n\nSmallest first: the IFAK before the\nMFAK, so the big bag stays full the\nlongest.\nBiggest first: the other way round.</English>
             <Chinesesimp>有多个包时，治疗优先从哪个包取用物品。\n\n优先最小：先用 IFAK，再用 MFAK，\n让大包尽可能长时间保持充足。\n优先最大：顺序相反。</Chinesesimp>
@@ -93,9 +69,29 @@
             <English>Smallest kit first</English>
             <Chinesesimp>优先最小的包</Chinesesimp>
         </Key>
-        <Key ID="STR_efak_medical_Setting_KitSizeOrder_Biggest">
-            <English>Biggest kit first</English>
-            <Chinesesimp>优先最大的包</Chinesesimp>
+        <Key ID="STR_efak_medical_Setting_MarkNextSource">
+            <English>Medical menu: highlight the supply used next</English>
+            <Chinesesimp>医疗菜单：突出显示下次使用的物资来源</Chinesesimp>
+        </Key>
+        <Key ID="STR_efak_medical_Setting_MarkNextSource_Desc">
+            <English>In the item counts of a treatment, the\nline the next one is taken from is\nframed: » 15 in MFAK «.\n\nYour inventory, the patient's, a kit or\na kit lying on the ground.</English>
+            <Chinesesimp>在治疗物品数量列表中，为下次使用的\n来源行添加标记：» 15 位于 MFAK «。\n\n来源可以是自己的物品栏、伤员物品栏、\n随身包或地面上的包。</Chinesesimp>
+        </Key>
+        <Key ID="STR_efak_medical_Setting_NearbyRange">
+            <English>Treat out of it lying nearby</English>
+            <Chinesesimp>使用附近地面包内物品的距离</Chinesesimp>
+        </Key>
+        <Key ID="STR_efak_medical_Setting_NearbyRange_Desc">
+            <English>How far from the medic a kit of this\ntype may lie on the ground and still be\nused for treatments, in meters - a bag\nset down next to the casualty.\n\n0: off, it has to be carried.\n\nOnly with &quot;Treat out of this kit&quot; on.</English>
+            <Chinesesimp>此类型的包放在地面时，医护兵可以\n直接使用其物品治疗的最大距离（米）。\n例如放在伤员旁的医疗包。\n\n0：禁用，必须随身携带。\n\n仅在开启“直接使用包内物品治疗”时生效。</Chinesesimp>
+        </Key>
+        <Key ID="STR_efak_medical_Setting_UseFromKit">
+            <English>Treat out of this kit</English>
+            <Chinesesimp>直接使用包内物品治疗</Chinesesimp>
+        </Key>
+        <Key ID="STR_efak_medical_Setting_UseFromKit_Desc">
+            <English>Lets ACE treatments use what is inside\nkits of this type, without taking it out\nfirst.\n\nOff: this kit has to be opened and its\ncontents taken out before they can be\nused, and the medical menu does not\ncount them.</English>
+            <Chinesesimp>允许 ACE 治疗直接使用此类型包内的物品，\n无需先取出。\n\n关闭：必须打开此包并取出物品后\n才能使用，医疗菜单也不会统计\n这些物品。</Chinesesimp>
         </Key>
         <Key ID="STR_efak_medical_Setting_UseOrder">
             <English>ACE medical: use kit supplies</English>
@@ -104,6 +100,10 @@
         <Key ID="STR_efak_medical_Setting_UseOrder_Desc">
             <English>What a treatment uses up first: loose\nitems, items inside kits, or the kits\nlying on the ground near the medic.\n\nLoose items come out of the uniform\nfirst, then the vest, then the backpack.\n\nWhich kit goes first is set with\n"Whose kits are used first" and\n"Which kit is used first".</English>
             <Chinesesimp>治疗时优先消耗散装物品、随身包内物品，\n还是医护兵附近地面包内的物品。\n\n散装物品依次从制服、背心、背包取用。\n\n包的优先顺序由“优先使用谁的包”和\n“优先使用哪个包”决定。</Chinesesimp>
+        </Key>
+        <Key ID="STR_efak_medical_Setting_UseOrder_Ground">
+            <English>Kits on the ground first, then loose items, then carried kits</English>
+            <Chinesesimp>优先地面包，其次散装物品，最后随身包</Chinesesimp>
         </Key>
         <Key ID="STR_efak_medical_Setting_UseOrder_Inventory">
             <English>Loose items first, kits last</English>

@@ -11,7 +11,7 @@ private _theme = configFile >> "EFAK_Theme";
 private _fnc_colour = {
     params ["_name", "_own"];
     private _value = getArray (_theme >> _name);
-    if (count _value == 4 && {_value findIf {!(_x isEqualType 0)} == -1}) then {_value} else {_own}
+    [_own, _value] select (count _value == 4 && {_value isEqualTypeAll 0})
 };
 private _fnc_texture = {
     params ["_name", "_own"];

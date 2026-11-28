@@ -93,7 +93,8 @@
 #define IDC_EFAK_RENAME             88528 // the pencil next to the left title
 #define IDC_EFAK_RENAME_EDIT        88529 // the name being typed, over the selected kit's row
 #define IDC_EFAK_RENAME_RESET       88530 // back to the usual name, at the end of that box
-#define KIT_ROW_H                   (6 * GRID_H) // a row of the kit list
+// A row of the kit list
+#define KIT_ROW_H                   (6 * GRID_H)
 // Search and sort above the contents list, copies of ACE's own right panel controls
 #define IDC_EFAK_SEARCH             88520
 #define IDC_EFAK_SEARCH_BUTTON      88521
@@ -147,6 +148,8 @@
 #define MASS_EPSILON 0.0001
 
 // Keys, from defineDIKCodes.inc
+#define DIK_RETURN      28
+#define DIK_NUMPADENTER 156
 #define DIK_LEFT    203
 #define DIK_RIGHT   205
 

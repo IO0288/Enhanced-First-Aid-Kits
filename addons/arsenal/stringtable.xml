@@ -1,101 +1,37 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Project name="efak">
     <Package name="arsenal">
-        <Key ID="STR_efak_arsenal_Tab_Tooltip">
-            <English>First aid kits in this unit's inventory</English>
-            <Chinesesimp>此单位携带的急救包</Chinesesimp>
+        <Key ID="STR_efak_arsenal_Button_Contents">
+            <English>First aid kit contents</English>
+            <Chinesesimp>急救包内物品</Chinesesimp>
         </Key>
-        <Key ID="STR_efak_arsenal_Tab_Disabled_Unit">
-            <English>First aid kits can only be packed for your own unit</English>
-            <Chinesesimp>只能为自己的单位装填急救包</Chinesesimp>
-        </Key>
-        <Key ID="STR_efak_arsenal_Header_Kits">
-            <English>First aid kits in this unit's inventory</English>
-            <Chinesesimp>此单位携带的急救包</Chinesesimp>
-        </Key>
-        <Key ID="STR_efak_arsenal_Hint_Kits">
-            <English>The kits in this unit's inventory, each set up on its own</English>
-            <Chinesesimp>此单位携带的急救包，每个包均可单独配置</Chinesesimp>
-        </Key>
-        <Key ID="STR_efak_arsenal_Row_Kits_Tooltip">
-            <English>%1 - carried in: %2. %3.</English>
-            <Chinesesimp>%1 - 存放位置：%2。%3。</Chinesesimp>
-        </Key>
-        <Key ID="STR_efak_arsenal_Row_Kits_Changes">
-            <English>Changes apply to this kit only</English>
-            <Chinesesimp>修改仅应用于此急救包</Chinesesimp>
-        </Key>
-        <Key ID="STR_efak_arsenal_Row_Preparing">
-            <English>%1x %2 (being prepared)</English>
-            <Chinesesimp>%1 个 %2（准备中）</Chinesesimp>
-        </Key>
-        <Key ID="STR_efak_arsenal_Row_NoKits">
-            <English>This unit carries no first aid kits</English>
-            <Chinesesimp>此单位未携带急救包</Chinesesimp>
-        </Key>
-        <Key ID="STR_efak_arsenal_Row_Loading">
-            <English>Kit contents are still loading...</English>
-            <Chinesesimp>正在加载包内物品……</Chinesesimp>
-        </Key>
-        <Key ID="STR_efak_arsenal_Header_Contents">
-            <English>Contents: %1</English>
-            <Chinesesimp>包内物品：%1</Chinesesimp>
-        </Key>
-        <Key ID="STR_efak_arsenal_Hint_Preparing">
-            <English>Being prepared - these kits show up here in a moment</English>
-            <Chinesesimp>正在准备，急救包稍后将显示在此处</Chinesesimp>
-        </Key>
-        <Key ID="STR_efak_arsenal_Hint_NoKits">
-            <English>Put a first aid kit into the uniform, vest or backpack first</English>
-            <Chinesesimp>请先将急救包放入制服、背心或背包</Chinesesimp>
-        </Key>
-        <Key ID="STR_efak_arsenal_Load">
-            <English>Load</English>
-            <Chinesesimp>负载</Chinesesimp>
-        </Key>
-        <Key ID="STR_efak_arsenal_Reason_NotInArsenal">
-            <English>Not available in this arsenal</English>
-            <Chinesesimp>此军械库未提供该物品</Chinesesimp>
-        </Key>
-        <Key ID="STR_efak_arsenal_Reason_NotAllowed">
-            <English>That does not belong in this kit</English>
-            <Chinesesimp>此包不允许存放该物品</Chinesesimp>
-        </Key>
-        <Key ID="STR_efak_arsenal_Rename_Tooltip">
-            <English>Give the selected kit a name of its own.\nReturn keeps it, an empty name gives\nback the usual one.</English>
-            <Chinesesimp>为选中的包设置自定义名称。\n按回车保存，留空则恢复默认名称。</Chinesesimp>
-        </Key>
-        <Key ID="STR_efak_arsenal_RenameReset_Tooltip">
-            <English>Back to the usual name</English>
-            <Chinesesimp>恢复默认名称</Chinesesimp>
+        <Key ID="STR_efak_arsenal_Button_Kits">
+            <English>First aid kits</English>
+            <Chinesesimp>急救包</Chinesesimp>
         </Key>
         <Key ID="STR_efak_arsenal_Clear_Tooltip">
             <English>Empty every kit of this type</English>
             <Chinesesimp>清空此类型的所有包</Chinesesimp>
         </Key>
-        <Key ID="STR_efak_arsenal_ShowAll">
-            <English>All allowed items</English>
-            <Chinesesimp>所有允许的物品</Chinesesimp>
+        <Key ID="STR_efak_arsenal_Container_Backpack">
+            <English>Backpack</English>
+            <Chinesesimp>背包</Chinesesimp>
         </Key>
-        <Key ID="STR_efak_arsenal_ShowAll_Tooltip">
-            <English>List every item this kit may hold, not only what it holds now</English>
-            <Chinesesimp>列出此包允许存放的所有物品，而不仅是当前已有的物品</Chinesesimp>
+        <Key ID="STR_efak_arsenal_Container_Uniform">
+            <English>Uniform</English>
+            <Chinesesimp>制服</Chinesesimp>
         </Key>
-        <Key ID="STR_efak_arsenal_UseDefaults">
-            <English>Use CBA default</English>
-            <Chinesesimp>使用 CBA 默认配置</Chinesesimp>
+        <Key ID="STR_efak_arsenal_Container_Vest">
+            <English>Vest</English>
+            <Chinesesimp>背心</Chinesesimp>
         </Key>
-        <Key ID="STR_efak_arsenal_UseDefaults_Tooltip">
-            <English>On: this kit holds the default contents\nfrom the mission's CBA settings and\nalways comes back with them - when you\nload a saved loadout or respawn with\nyour gear. The list is locked.\n\nOff: this kit keeps what is in it.\nSaving a loadout saves exactly these\nitems, and they are what you get back\nafter loading it or respawning.</English>
-            <Chinesesimp>开启：此包使用任务 CBA 设置中的默认物品，\n加载已保存的配装或携带装备重生时，\n都会恢复默认物品。物品列表将被锁定。\n\n关闭：保留包内现有物品。\n保存配装会准确保存这些物品，\n加载配装或重生时也会恢复这些物品。</Chinesesimp>
+        <Key ID="STR_efak_arsenal_Header_Contents">
+            <English>Contents: %1</English>
+            <Chinesesimp>包内物品：%1</Chinesesimp>
         </Key>
-        <Key ID="STR_efak_arsenal_UseDefaults_Tooltip_Forced">
-            <English>In this mission, every kit of this type\ncomes out of a loadout with the default\ncontents, whichever way this box is set.</English>
-            <Chinesesimp>此任务中，此类型的所有包在加载配装后\n都会恢复默认物品，与此选项的状态无关。</Chinesesimp>
-        </Key>
-        <Key ID="STR_efak_arsenal_Hint_Locked">
-            <English>Locked: untick "Use CBA default" to change this kit</English>
-            <Chinesesimp>已锁定：取消勾选“使用 CBA 默认配置”后才能修改此包</Chinesesimp>
+        <Key ID="STR_efak_arsenal_Header_Kits">
+            <English>First aid kits in this unit's inventory</English>
+            <Chinesesimp>此单位携带的急救包</Chinesesimp>
         </Key>
         <Key ID="STR_efak_arsenal_Hint_EditNothing">
             <English>The mission does not allow changing this kit in the arsenal</English>
@@ -109,13 +45,61 @@
             <English>Loadouts always bring the default contents for this kit type</English>
             <Chinesesimp>加载配装时，此类型的包始终恢复默认物品</Chinesesimp>
         </Key>
-        <Key ID="STR_efak_arsenal_Button_Kits">
-            <English>First aid kits</English>
-            <Chinesesimp>急救包</Chinesesimp>
+        <Key ID="STR_efak_arsenal_Hint_Kits">
+            <English>The kits in this unit's inventory, each set up on its own</English>
+            <Chinesesimp>此单位携带的急救包，每个包均可单独配置</Chinesesimp>
         </Key>
-        <Key ID="STR_efak_arsenal_Button_Contents">
-            <English>First aid kit contents</English>
-            <Chinesesimp>急救包内物品</Chinesesimp>
+        <Key ID="STR_efak_arsenal_Hint_Locked">
+            <English>Locked: untick "Use CBA default" to change this kit</English>
+            <Chinesesimp>已锁定：取消勾选“使用 CBA 默认配置”后才能修改此包</Chinesesimp>
+        </Key>
+        <Key ID="STR_efak_arsenal_Hint_NoKits">
+            <English>Put a first aid kit into the uniform, vest or backpack first</English>
+            <Chinesesimp>请先将急救包放入制服、背心或背包</Chinesesimp>
+        </Key>
+        <Key ID="STR_efak_arsenal_Hint_Preparing">
+            <English>Being prepared - these kits show up here in a moment</English>
+            <Chinesesimp>正在准备，急救包稍后将显示在此处</Chinesesimp>
+        </Key>
+        <Key ID="STR_efak_arsenal_Load">
+            <English>Load</English>
+            <Chinesesimp>负载</Chinesesimp>
+        </Key>
+        <Key ID="STR_efak_arsenal_Reason_NotAllowed">
+            <English>That does not belong in this kit</English>
+            <Chinesesimp>此包不允许存放该物品</Chinesesimp>
+        </Key>
+        <Key ID="STR_efak_arsenal_Reason_NotInArsenal">
+            <English>Not available in this arsenal</English>
+            <Chinesesimp>此军械库未提供该物品</Chinesesimp>
+        </Key>
+        <Key ID="STR_efak_arsenal_RenameReset_Tooltip">
+            <English>Back to the usual name</English>
+            <Chinesesimp>恢复默认名称</Chinesesimp>
+        </Key>
+        <Key ID="STR_efak_arsenal_Rename_Tooltip">
+            <English>Give the selected kit a name of its own.\nReturn keeps it, an empty name gives\nback the usual one.</English>
+            <Chinesesimp>为选中的包设置自定义名称。\n按回车保存，留空则恢复默认名称。</Chinesesimp>
+        </Key>
+        <Key ID="STR_efak_arsenal_Row_Kits_Changes">
+            <English>Changes apply to this kit only</English>
+            <Chinesesimp>修改仅应用于此急救包</Chinesesimp>
+        </Key>
+        <Key ID="STR_efak_arsenal_Row_Kits_Tooltip">
+            <English>%1 - carried in: %2. %3.</English>
+            <Chinesesimp>%1 - 存放位置：%2。%3。</Chinesesimp>
+        </Key>
+        <Key ID="STR_efak_arsenal_Row_Loading">
+            <English>Kit contents are still loading...</English>
+            <Chinesesimp>正在加载包内物品……</Chinesesimp>
+        </Key>
+        <Key ID="STR_efak_arsenal_Row_NoKits">
+            <English>This unit carries no first aid kits</English>
+            <Chinesesimp>此单位未携带急救包</Chinesesimp>
+        </Key>
+        <Key ID="STR_efak_arsenal_Row_Preparing">
+            <English>%1x %2 (being prepared)</English>
+            <Chinesesimp>%1 个 %2（准备中）</Chinesesimp>
         </Key>
         <Key ID="STR_efak_arsenal_Setting_OwnCategory">
             <English>Own arsenal category for kits</English>
@@ -125,25 +109,13 @@
             <English>On: kits get a category of their own\ndown the right edge of the arsenal,\nwith the mod's icon, and are listed\nthere and nowhere else.\n\nOff: kits stay with the medical items,\nwhere ACE files them. The category\nthen only shows up inside the kits tab,\nfor sorting what a kit holds.</English>
             <Chinesesimp>开启：在军械库右侧添加带有模组图标的\n独立分类，急救包只在该分类中显示。\n\n关闭：急救包保留在 ACE 的医疗物品分类中。\n独立分类仅在急救包选项卡内显示，\n用于筛选包内物品。</Chinesesimp>
         </Key>
-        <Key ID="STR_efak_arsenal_Container_Uniform">
-            <English>Uniform</English>
-            <Chinesesimp>制服</Chinesesimp>
+        <Key ID="STR_efak_arsenal_ShowAll">
+            <English>All allowed items</English>
+            <Chinesesimp>所有允许的物品</Chinesesimp>
         </Key>
-        <Key ID="STR_efak_arsenal_Container_Vest">
-            <English>Vest</English>
-            <Chinesesimp>背心</Chinesesimp>
-        </Key>
-        <Key ID="STR_efak_arsenal_Container_Backpack">
-            <English>Backpack</English>
-            <Chinesesimp>背包</Chinesesimp>
-        </Key>
-        <Key ID="STR_efak_arsenal_Sort_Name">
-            <English>Sort alphabetically</English>
-            <Chinesesimp>按名称排序</Chinesesimp>
-        </Key>
-        <Key ID="STR_efak_arsenal_Sort_Mass">
-            <English>Sort by weight</English>
-            <Chinesesimp>按重量排序</Chinesesimp>
+        <Key ID="STR_efak_arsenal_ShowAll_Tooltip">
+            <English>List every item this kit may hold, not only what it holds now</English>
+            <Chinesesimp>列出此包允许存放的所有物品，而不仅是当前已有的物品</Chinesesimp>
         </Key>
         <Key ID="STR_efak_arsenal_Sort_Amount">
             <English>Sort by amount</English>
@@ -156,6 +128,34 @@
         <Key ID="STR_efak_arsenal_Sort_Descending">
             <English>Descending</English>
             <Chinesesimp>降序</Chinesesimp>
+        </Key>
+        <Key ID="STR_efak_arsenal_Sort_Mass">
+            <English>Sort by weight</English>
+            <Chinesesimp>按重量排序</Chinesesimp>
+        </Key>
+        <Key ID="STR_efak_arsenal_Sort_Name">
+            <English>Sort alphabetically</English>
+            <Chinesesimp>按名称排序</Chinesesimp>
+        </Key>
+        <Key ID="STR_efak_arsenal_Tab_Disabled_Unit">
+            <English>First aid kits can only be packed for your own unit</English>
+            <Chinesesimp>只能为自己的单位装填急救包</Chinesesimp>
+        </Key>
+        <Key ID="STR_efak_arsenal_Tab_Tooltip">
+            <English>First aid kits in this unit's inventory</English>
+            <Chinesesimp>此单位携带的急救包</Chinesesimp>
+        </Key>
+        <Key ID="STR_efak_arsenal_UseDefaults">
+            <English>Use CBA default</English>
+            <Chinesesimp>使用 CBA 默认配置</Chinesesimp>
+        </Key>
+        <Key ID="STR_efak_arsenal_UseDefaults_Tooltip">
+            <English>On: this kit holds the default contents\nfrom the mission's CBA settings and\nalways comes back with them - when you\nload a saved loadout or respawn with\nyour gear. The list is locked.\n\nOff: this kit keeps what is in it.\nSaving a loadout saves exactly these\nitems, and they are what you get back\nafter loading it or respawning.</English>
+            <Chinesesimp>开启：此包使用任务 CBA 设置中的默认物品，\n加载已保存的配装或携带装备重生时，\n都会恢复默认物品。物品列表将被锁定。\n\n关闭：保留包内现有物品。\n保存配装会准确保存这些物品，\n加载配装或重生时也会恢复这些物品。</Chinesesimp>
+        </Key>
+        <Key ID="STR_efak_arsenal_UseDefaults_Tooltip_Forced">
+            <English>In this mission, every kit of this type\ncomes out of a loadout with the default\ncontents, whichever way this box is set.</English>
+            <Chinesesimp>此任务中，此类型的所有包在加载配装后\n都会恢复默认物品，与此选项的状态无关。</Chinesesimp>
         </Key>
     </Package>
 </Project>
