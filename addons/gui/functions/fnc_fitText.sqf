@@ -42,7 +42,7 @@ while {_over - _fits > 1} do {
 private _kept = _chars select [0, _fits];
 
 // No space in front of the dots.
-while {_kept isNotEqualTo [] && {(_kept select (count _kept - 1)) == 32}} do {
+while {_kept isNotEqualTo [] && {(_kept select -1) == 32}} do {
     _kept deleteAt (count _kept - 1);
 };
 

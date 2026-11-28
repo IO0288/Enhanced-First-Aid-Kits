@@ -33,8 +33,8 @@ _position params ["_left", "_top", "_width", "_height"];
 // group's corner rather than the screen's.
 private _fnc_snapX = {round (_this / pixelW) * pixelW};
 private _fnc_snapY = {round (_this / pixelH) * pixelH};
-private _originX = [safezoneX, 0] select !isNull _group;
-private _originY = [safezoneY, 0] select !isNull _group;
+private _originX = [safeZoneX, 0] select !isNull _group;
+private _originY = [safeZoneY, 0] select !isNull _group;
 private _x0 = _originX + ((_left - _originX) call _fnc_snapX);
 private _y0 = _originY + ((_top - _originY) call _fnc_snapY);
 private _x1 = _originX + ((_left + _width - _originX) call _fnc_snapX);

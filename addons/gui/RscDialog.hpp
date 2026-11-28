@@ -17,10 +17,10 @@ class EFAK_PouchDialog {
         // The world behind, dimmed, so the window has the attention.
         class Dim: EFAK_PanelRect {
             idc = IDC_BACKGROUND;
-            x = QUOTE(safezoneX);
-            y = QUOTE(safezoneY);
-            w = QUOTE(safezoneW);
-            h = QUOTE(safezoneH);
+            x = QUOTE(safeZoneX);
+            y = QUOTE(safeZoneY);
+            w = QUOTE(safeZoneW);
+            h = QUOTE(safeZoneH);
             colorBackground[] = C_DIM;
         };
 

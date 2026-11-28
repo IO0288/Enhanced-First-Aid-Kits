@@ -62,7 +62,7 @@ private _created = [];
 
 // Under the menu, over everything else: a click there closes it.
 private _catcher = _display ctrlCreate ["EFAK_MenuCatcher", -1];
-_catcher ctrlSetPosition [safezoneX, safezoneY, safezoneW, safezoneH];
+_catcher ctrlSetPosition [safeZoneX, safeZoneY, safeZoneW, safeZoneH];
 _catcher ctrlCommit 0;
 _created pushBack _catcher;
 

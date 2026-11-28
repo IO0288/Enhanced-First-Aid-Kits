@@ -251,11 +251,11 @@
 //                  line over the hint
 //   34.15 - 36.00  the hint, under a line like the header's
 // ---------------------------------------------------------------------------
-#define POUCH_W ((SQUARE(safezoneH * 1.1)) min (safezoneW * 0.96))
-#define POUCH_H (0.95 * safezoneH)
+#define POUCH_W ((SQUARE(safeZoneH * 1.1)) min (safeZoneW * 0.96))
+#define POUCH_H (0.95 * safeZoneH)
 #define POUCH_VISIBLE_H (ROW * 36)
-#define POUCH_X (safezoneX + (safezoneW - POUCH_W) / 2)
-#define POUCH_Y (safezoneY + (safezoneH - POUCH_VISIBLE_H) / 2)
+#define POUCH_X (safeZoneX + (safeZoneW - POUCH_W) / 2)
+#define POUCH_Y (safeZoneY + (safeZoneH - POUCH_VISIBLE_H) / 2)
 
 #define ROW (POUCH_H / 37)
 #define COL (POUCH_W / 24)
@@ -266,8 +266,8 @@
 
 // On the screen's pixels: an edge on the nearest one, a length in whole ones. Panels are see-through,
 // so their pieces must meet exactly - an overlap would show as a darker line, a gap as a lighter one.
-#define SNAP_X(V) (safezoneX + round(((V) - safezoneX) / pixelW) * pixelW)
-#define SNAP_Y(V) (safezoneY + round(((V) - safezoneY) / pixelH) * pixelH)
+#define SNAP_X(V) (safeZoneX + round(((V) - safeZoneX) / pixelW) * pixelW)
+#define SNAP_Y(V) (safeZoneY + round(((V) - safeZoneY) / pixelH) * pixelH)
 #define SNAP_W(V) (floor((V) / pixelW) * pixelW)
 #define SNAP_H(V) (floor((V) / pixelH) * pixelH)
 
@@ -385,12 +385,12 @@
 //   4.55 - 20.25  the list as a card
 //  20.75 - 22.45  Take
 // ---------------------------------------------------------------------------
-#define POPUP_ROW       (safezoneH / 40)
+#define POPUP_ROW       (safeZoneH / 40)
 #define POPUP_PAD       (POPUP_ROW * 0.6)
-#define POPUP_W         ((SQUARE(POPUP_ROW * 14.9)) min (safezoneW * 0.4))
+#define POPUP_W         ((SQUARE(POPUP_ROW * 14.9)) min (safeZoneW * 0.4))
 #define POPUP_H         (POPUP_ROW * 23.05)
-#define POPUP_X         (safezoneX + safezoneW - POPUP_W - SQUARE(POPUP_ROW * 1.4))
-#define POPUP_Y         (safezoneY + (safezoneH - POPUP_H) / 2)
+#define POPUP_X         (safeZoneX + safeZoneW - POPUP_W - SQUARE(POPUP_ROW * 1.4))
+#define POPUP_Y         (safeZoneY + (safeZoneH - POPUP_H) / 2)
 #define POPUP_IN_X      (SQUARE(POPUP_PAD))
 #define POPUP_HEAD_H    (POPUP_ROW * 2.8)
 #define POPUP_NAME_H    (POPUP_ROW * 1.35)

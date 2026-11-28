@@ -54,7 +54,7 @@ private _actions = [];
             (_this select 2) params ["_kitClass"];
             [_player, _kitClass, _target] call FUNC(unpackAll);
         },
-        {!(([_this select 2 select 0] call FUNC(getContents)) isEqualTo [])},
+        {([_this select 2 select 0] call FUNC(getContents)) isNotEqualTo []},
         {},
         [_kitClass]
     ] call ACEFUNC(interact_menu,createAction);
